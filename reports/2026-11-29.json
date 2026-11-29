@@ -1,0 +1,186 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T00:08:52Z",
+  "headline": "AI 助手、短劇繼續霸榜，台灣黑五同聖誕送禮需求持續",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台澳中小企開 AI 助手實戰班，教寫文案、客服、整理報表。",
+      "evidence": "App Store：Gemini、ChatGPT、Claude 喺港澳新日韓榜；澳門 WorkBuddy 第 20。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "SG",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇 TW 第 1、MO 第 2、HK 第 2；泰國 Melolo 第 4。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台灣黑五優惠代購",
+      "idea": "整理好市多黑五同便利店優惠，做比價頁或團購代購。",
+      "evidence": "Google 台灣：好市多黑五 11/29 1 千、7-11 咖啡買一送一 1 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "台灣發票記帳教學",
+      "idea": "教小店用發票載具對獎同記帳，做影片或電子報。",
+      "evidence": "App Store 台灣：發票載具 App 排第 6。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕願望清單服務",
+      "idea": "幫客戶設計禮物清單同抽籤交換禮物活動，做套裝或帶團。",
+      "evidence": "App Store：荷蘭 Lootjestrekken.nl 第 6；美國 GoWish 第 9。",
+      "regions": [
+        "NL",
+        "US"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Meta Muse 喺日新英美上榜，多地榜有 Claude、Gemini。",
+      "regions": [
+        "JP",
+        "SG",
+        "GB",
+        "US",
+        "HK",
+        "MO",
+        "KR",
+        "TW"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂港台澳，泰國有 Melolo、PineDrama 等四個短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "SG",
+        "US"
+      ]
+    },
+    {
+      "title": "黑五購物季",
+      "detail": "台灣好市多黑五熱搜；美國 Best Buy 上榜；泰國 Shopee 12.12 上榜。",
+      "regions": [
+        "TW",
+        "US",
+        "TH"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "發票記帳、聖誕送禮持續；黑五重點由英荷轉到台灣。",
+    "英荷黑五搜尋、日本聯名今日冇再出現。"
+  ],
+  "regions": {
+    "HK": "八達通熱搜 5 千；Omart、紅果短劇上榜。",
+    "TW": "好市多黑五、7-11 咖啡熱搜；發票載具上榜。",
+    "MO": "冇 Google；App 榜有 WorkBuddy。",
+    "JP": "餐飲零售 App 上榜；Spitz 熱搜 5 萬。",
+    "KR": "Claude、Duolingo 上榜；來源以體育為主。",
+    "SG": "Temu、拼多多、IKEA 上榜；足球熱搜為主。",
+    "TH": "短劇 App 四個上榜；Shopee 12.12 上榜。",
+    "IN": "Nykaa、Meesho 購物 App 上榜；多係板球。",
+    "GB": "Muse、Whatnot、Vinted 上榜；熱搜多係足球。",
+    "GB-SCT": "冇 App 同維基數據；熱搜多係足球同天氣。",
+    "NL": "抽籤 App、bol、Joybuy 上榜。",
+    "US": "熱搜多係地震同美式足球；Best Buy 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "八达通",
+      "麥當勞APP",
+      "city'super HK"
+    ],
+    "TW": [
+      "發票載具：統一發票對獎+雲端加碼獎+夢幻發票自訂圖片",
+      "紅果短劇 - 好內容多品類隨心看",
+      "7 11 咖啡 買 一 送 一",
+      "好 市 多 黑 五 11 29",
+      "MUJI passport 台灣",
+      "Trip.com - 酒店機票高鐵預訂平台"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "WorkBuddy - AI 工作助理"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "マツキヨココカラ公式アプリ",
+      "ファミマのアプリ「ファミペイ」",
+      "セブン 半額"
+    ],
+    "KR": [
+      "듀오링고(Duolingo): 언어 학습",
+      "알바몬 - 대한민국 1위 아르바이트 플랫폼",
+      "유니클로 UNIQLO - 쇼핑"
+    ],
+    "SG": [
+      "IKEA – Home furnishings",
+      "Temu: Shop Like a Billionaire",
+      "红果短剧 - 好内容多品类随心看",
+      "down jacket"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas"
+    ],
+    "IN": [
+      "Nykaa – Makeup/Beauty Shopping",
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App"
+    ],
+    "GB": [
+      "Whatnot: Shop, Sell, Connect",
+      "Boots: Beauty & Pharmacy",
+      "Vinted: Shop & sell pre-loved"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Joybuy-Don't just buy, Joybuy!",
+      "Woolsocks: The money app"
+    ],
+    "US": [
+      "GoWish - Your Digital Wishlist",
+      "Best Buy: Tech Deals & Savings",
+      "Vinted: Pre-loved marketplace"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google；港澳蘇格蘭冇維基",
+    "蘇格蘭冇 App Store 數據",
+    "維基已略過成人頁同雜訊"
+  ]
+}
