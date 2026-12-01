@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T00:09:15Z",
+  "headline": "AI 助手、短劇繼續霸榜，12.12 同聖誕送禮需求升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "ChatGPT、Gemini、Claude 喺港台日韓新印英荷美 App 榜；Muse 日英新美上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "SG",
+        "GB"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "紅果短劇港澳 App 榜第 1、台灣第 2；泰國 Melolo 第 2、ReelShort 第 8。",
+      "regions": [
+        "HK",
+        "MO",
+        "TW",
+        "TH",
+        "JP"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台灣高股息 ETF 教學",
+      "idea": "做高息 ETF 配息入門短片、電子報或收費講座，只講教育內容。",
+      "evidence": "台灣熱搜「00918 配息」5 千、「00713 配 息」2 千、「台 股」2 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "台灣發票記帳教學",
+      "idea": "教小店用發票載具對獎、記帳同報稅，出短片或工作坊。",
+      "evidence": "台灣 App 榜「統一發票兌獎」第 7、「發票載具」第 17。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕抽籤願望清單服務",
+      "idea": "做抽籤交換禮物同願望清單網頁，附帶禮品代購或團購。",
+      "evidence": "荷蘭 App 榜 Lootjestrekken 第 3；美國 GoWish 願望清單第 10。",
+      "regions": [
+        "NL",
+        "US"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "九個地區 App 榜都有 ChatGPT、Gemini、Claude；Muse 日英新美上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂港澳；泰國榜同時有 Melolo、PineDrama、DramaWave。",
+      "regions": [
+        "HK",
+        "MO",
+        "TW",
+        "TH",
+        "JP",
+        "SG"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "新加坡、泰國 Shopee 12.12 上榜；荷蘭聖尼古拉斯節抽籤 App 上榜。",
+      "regions": [
+        "SG",
+        "TH",
+        "NL",
+        "US"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "發票記帳、聖誕送禮持續；黑五換成 Shopee 12.12。",
+    "台灣黑五代購同英荷黑五搜尋今日冇再出現。"
+  ],
+  "regions": {
+    "HK": "粥、保險、轉數快熱搜；積金易 App 上榜。",
+    "TW": "高息 ETF 配息熱搜；發票 App 同 MUJI 上榜。",
+    "MO": "冇 Google 同維基數據；App 榜有紅果短劇、天氣。",
+    "JP": "Muse 登頂；ちいかわセブンコラボ熱搜 2 千。",
+    "KR": "熱搜多係體育同時事；Claude、Duolingo 上榜。",
+    "SG": "Shopee 12.12 上榜；利率同 HDB 熱搜。",
+    "TH": "Shopee 12.12 同多個短劇 App 上榜。",
+    "IN": "股市同板球熱搜；Blinkit、Meesho 上榜。",
+    "GB": "GTA 6 退款熱搜 1 萬；Vinted、Whatnot 熱。",
+    "GB-SCT": "只有熱搜，多係機場、議會稅同移民新例。",
+    "NL": "能源合約熱搜 2 千；抽籤 App 第 3。",
+    "US": "熱搜多係天氣、體育；GoWish 願望清單 App 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "保險",
+      "轉數快",
+      "積金易 (eMPF)",
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "TW": [
+      "00918 配息",
+      "00713 配 息",
+      "台 股",
+      "統一發票兌獎",
+      "MUJI passport 台灣",
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ちいかわセブンコラボ",
+      "GoodShort(グッドショート)-ショートドラマいつでも",
+      "Too Good To Go:おいしい選択をはじめよう"
+    ],
+    "KR": [
+      "듀오링고(Duolingo): 언어 학습"
+    ],
+    "SG": [
+      "Shopee 12.12 Birthday Sale",
+      "hdb",
+      "housing"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "PineDrama - Short Dramas",
+      "Melolo - Short Movie & TV"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more"
+    ],
+    "GB": [
+      "gta 6 playstation 5 refund",
+      "Vinted: Shop & sell pre-loved"
+    ],
+    "GB-SCT": [
+      "council tax"
+    ],
+    "NL": [
+      "energiecontract",
+      "Lootjestrekken.nl | Drawnames"
+    ],
+    "US": [
+      "GoWish - Your Digital Wishlist",
+      "free coffee dunkin code"
+    ]
+  },
+  "caveats": [
+    "蘇格蘭冇 App Store、維基數據。",
+    "澳門冇 Google；港澳維基缺。",
+    "維基已略過選舉同成人頁面。"
+  ]
+}
