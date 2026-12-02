@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:09:15Z",
+  "headline": "AI 助手、短劇照常霸榜，黑五同 12.12 需求升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "ChatGPT、Gemini、Claude 喺台日韓新印英荷美 App 榜；港澳有豆包、Meta AI。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "紅果短劇 App 榜港澳台第 1、新加坡第 11；泰國 Melolo 第 1、PineDrama 第 6。",
+      "regions": [
+        "HK",
+        "MO",
+        "TW",
+        "TH",
+        "SG"
+      ],
+      "score": 4
+    },
+    {
+      "title": "黑五好市多代購團購",
+      "idea": "整理好市多黑五優惠，做台灣團購、代購或比價頁。",
+      "evidence": "台灣 Google 熱搜「好 市 多 黑 五 12 1」2 千、「costco 好 市 多」2 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 4
+    },
+    {
+      "title": "聖誕抽籤願望清單服務",
+      "idea": "做抽籤交換禮物同願望清單網頁，附帶禮品代購或團購。",
+      "evidence": "荷蘭 App 榜 Lootjestrekken 第 3；美國 GoWish 願望清單第 10。",
+      "regions": [
+        "NL",
+        "US"
+      ],
+      "score": 3
+    },
+    {
+      "title": "台灣發票記帳教學",
+      "idea": "教小店用發票載具對獎、記帳同報稅，出短片或工作坊。",
+      "evidence": "台灣 App 榜「統一發票兌獎」第 10；「HealthGO 健康夠」第 5。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "九地 App 榜有 ChatGPT、Gemini 或 Claude；Muse 日英新美上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂港澳台；泰國、美國榜有 Melolo、PineDrama。",
+      "regions": [
+        "HK",
+        "MO",
+        "TW",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "好市多黑五、Shopee 12.12、荷蘭抽籤 App 同時上榜。",
+      "regions": [
+        "TW",
+        "TH",
+        "NL",
+        "US"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "黑五代購、聖誕抽籤願望清單持續；Shopee 12.12 仍上榜。",
+    "高股息 ETF 搜尋今日冇再出現。"
+  ],
+  "regions": {
+    "HK": "紅果短劇第 1；積金易第 11。",
+    "TW": "好市多黑五熱搜 2 千；發票兌獎第 10。",
+    "MO": "冇 Google；App 榜有天氣、螞蟻銀行。",
+    "JP": "Muse 第 1；Timee 兼職第 17。",
+    "KR": "Claude 第 2；LH 청약第 6。",
+    "SG": "CapCut 第 1、Temu 第 4。",
+    "TH": "Melolo 第 1；Shopee 12.12 第 10。",
+    "IN": "Blinkit、Meesho、Myntra 購物 App 滿榜。",
+    "GB": "LEGO 第 6、John Lewis 第 15。",
+    "GB-SCT": "只有 Google 數據，多係球賽同天氣。",
+    "NL": "Lootjestrekken 第 3；暖爐熱搜 1 千。",
+    "US": "Whatnot 第 4、GoWish 第 10。"
+  },
+  "hot": {
+    "HK": [
+      "積金易 (eMPF)",
+      "Global Blue - Shop Tax Free",
+      "KODAK Memory Link",
+      "奇華fans"
+    ],
+    "TW": [
+      "好 市 多 黑 五 12 1",
+      "costco 好 市 多",
+      "MUJI passport 台灣",
+      "統一發票兌獎",
+      "HealthGO 健康夠",
+      "Trip.com - 酒店機票高鐵預訂平台"
+    ],
+    "MO": [
+      "澳門天氣DSMG",
+      "WorkBuddy - AI 工作助理",
+      "螞蟻銀行（澳門）"
+    ],
+    "JP": [
+      "タイミー｜スキマバイト・単発バイト・短期バイトの求人アプリ",
+      "ホットペッパーグルメ",
+      "7NOW(byセブン-イレブン)デリバリー/フードデリバリー",
+      "マツキヨココカラ公式アプリ"
+    ],
+    "KR": [
+      "LH청약플러스",
+      "올리브영",
+      "실손24"
+    ],
+    "SG": [
+      "IKEA – Home furnishings",
+      "Temu: Shop Like a Billionaire"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App"
+    ],
+    "GB": [
+      "LEGO® Insiders: Shop & Rewards",
+      "John Lewis & Partners",
+      "Boots: Beauty & Pharmacy",
+      "Whatnot: Shop, Sell, Connect"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "HEMA",
+      "kachel"
+    ],
+    "US": [
+      "GoWish - Your Digital Wishlist",
+      "Whatnot: Shop, Sell, Connect",
+      "Vinted: Pre-loved marketplace"
+    ]
+  },
+  "caveats": [
+    "蘇格蘭冇 App Store、維基數據。",
+    "澳門冇 Google；港澳維基缺。",
+    "維基已略過選舉、成人頁面同雜訊。"
+  ]
+}
