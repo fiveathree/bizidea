@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:15:00Z",
+  "headline": "AI 助手、短劇繼續霸榜，普發一萬同聖誕抽籤帶動年尾消費",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App 榜：港 Gemini 第 1、豆包第 5；台 Claude 第 6、Gemini 第 7、ChatGPT 第 16。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App 榜：紅果短劇台澳第 1、港第 2、星第 12；泰國 Melolo 第 1、PineDrama 第 6。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "SG",
+        "TH"
+      ],
+      "score": 4
+    },
+    {
+      "title": "普發一萬消費優惠整合",
+      "idea": "整理商戶普發一萬優惠，做比價頁、團購或小店聯名套餐。",
+      "evidence": "台灣 Google 熱搜「普 發 一 萬」5 千；港「補貼」「惠 康」各 2 千。",
+      "regions": [
+        "TW",
+        "HK"
+      ],
+      "score": 4
+    },
+    {
+      "title": "小店記帳同健康工具教學",
+      "idea": "教台灣小店用記帳 App 管理現金流，出短片或工作坊。",
+      "evidence": "台灣 App Store「罐頭記帳」第 3、「HealthGO 健康夠」第 2。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕抽籤願望清單服務",
+      "idea": "做抽籤交換禮物同願望清單網頁，附帶禮品代購或團購。",
+      "evidence": "荷蘭 App Store Lootjestrekken 第 3；美國 GoWish 願望清單第 13。",
+      "regions": [
+        "NL",
+        "US"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "十地 App 榜有 ChatGPT、Gemini、Claude；Muse 喺日英新美上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "KR",
+        "SG",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂台澳、港第 2；泰國 Melolo 第 1，美國有 PineDrama。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "SG",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾回顧同購物",
+      "detail": "Spotify Wrapped 英國熱搜 10 萬；Shopee 12.12、抽籤 App 上榜。",
+      "regions": [
+        "GB",
+        "IN",
+        "TH",
+        "NL",
+        "US"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "聖誕抽籤、年尾優惠持續；普發一萬係新出現。",
+    "好市多黑五同高股息 ETF 搜尋今日冇再出現。"
+  ],
+  "regions": {
+    "HK": "Gemini 第 1、紅果第 2；惠康熱搜 2 千。",
+    "TW": "普發一萬熱搜 5 千；罐頭記帳第 3。",
+    "MO": "冇 Google；紅果第 1、螞蟻銀行第 8。",
+    "JP": "Muse 第 1；Timee 兼職第 17。",
+    "KR": "Claude 第 2；實損 24 第 8。",
+    "SG": "CapCut 第 1、Temu 第 3；紅果短劇第 12。",
+    "TH": "Melolo 第 1；Shopee 12.12 第 10。",
+    "IN": "Blinkit、Meesho 上榜；熱搜多係板球。",
+    "GB": "Wrapped 熱搜 10 萬；Whatnot 第 11。",
+    "GB-SCT": "只有 Google 數據，多係球賽同產品回收。",
+    "NL": "Lootjestrekken 第 3；HEMA 第 5。",
+    "US": "Vinted 第 5、GoWish 第 13；熱搜多係球賽。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "積金易 (eMPF)",
+      "惠 康",
+      "補貼",
+      "KODAK Memory Link",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+    ],
+    "TW": [
+      "普 發 一 萬",
+      "罐頭記帳-簡單天天記帳軟體",
+      "HealthGO 健康夠",
+      "MUJI passport 台灣",
+      "Trip.com - 酒店機票高鐵預訂平台",
+      "去哪吃"
+    ],
+    "MO": [
+      "WorkBuddy - AI 工作助理",
+      "螞蟻銀行（澳門）",
+      "澳門智慧教學"
+    ],
+    "JP": [
+      "タイミー｜スキマバイト・単発バイト・短期バイトの求人アプリ",
+      "ホットペッパーグルメ",
+      "7NOW(byセブン-イレブン)デリバリー/フードデリバリー",
+      "マツキヨココカラ公式アプリ"
+    ],
+    "KR": [
+      "실손24",
+      "올리브영",
+      "땡겨요",
+      "운전면허 PLUS - 운전면허 필기시험(2026최신판)",
+      "알바몬 - 대한민국 1위 아르바이트 플랫폼"
+    ],
+    "SG": [
+      "IKEA – Home furnishings",
+      "Temu: Shop Like a Billionaire",
+      "红果短剧 - 好内容多品类随心看"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "Nykaa Fashion - Shopping App"
+    ],
+    "GB": [
+      "Boots: Beauty & Pharmacy",
+      "Whatnot: Shop, Sell, Connect",
+      "Debenhams",
+      "product recall"
+    ],
+    "GB-SCT": [
+      "product recall"
+    ],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "HEMA",
+      "Joybuy-Don't just buy, Joybuy!",
+      "stroomprijs morgen"
+    ],
+    "US": [
+      "GoWish - Your Digital Wishlist",
+      "Whatnot: Shop, Sell, Connect",
+      "Vinted: Pre-loved marketplace",
+      "Best Buy: Tech Deals & Savings"
+    ]
+  },
+  "caveats": [
+    "蘇格蘭冇 App Store、維基數據。",
+    "澳門冇 Google；港澳維基缺。",
+    "維基已略過選舉、成人頁面同雜訊。"
+  ]
+}
