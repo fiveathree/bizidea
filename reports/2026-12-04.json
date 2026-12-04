@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:10:00Z",
+  "headline": "AI 助手、短劇繼續霸榜，台灣黑五同日本聯名周邊搜尋升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為小店開 AI 助手實戰班，教寫文案、回客人、整理報表。",
+      "evidence": "App 榜：港 Gemini 第 1、台 Claude 同 ChatGPT 上榜、日 Muse 第 1、韓 피클 AI 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "MO"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "紅果短劇 App Store 台第 1、港澳第 2；泰國 Melolo 第 1、PineDrama 第 4。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台灣好市多黑五攻略",
+      "idea": "整理好市多黑五必買清單，做比價短片、團購或代買跑腿。",
+      "evidence": "台灣 Google 熱搜「好 市 多」同「好 市 多 黑 五 12 4」各 5 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 4
+    },
+    {
+      "title": "日本聯名周邊代購",
+      "idea": "代購 7-11 ちいかわ吊飾同 JoJo 一番賞，賣畀港台收藏家。",
+      "evidence": "日本熱搜「セブン ちい かわ チャーム」1 萬、「ジョジョ 一番くじ」2 千。",
+      "regions": [
+        "JP"
+      ],
+      "score": 4
+    },
+    {
+      "title": "益生菌健康內容電商",
+      "idea": "做益生菌選購教學短片同健康食品小店，配合健康 App 用家。",
+      "evidence": "台灣熱搜「益生 菌」2 千；App Store「HealthGO 健康夠」排第 3。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "各地 App 榜都有 ChatGPT、Gemini、Claude；Muse 日英美登頂。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果、Melolo、PineDrama 喺港台澳泰美榜上有名。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "台灣黑五、泰國 Shopee 12.12、荷蘭抽籤 App 同步上榜。",
+      "regions": [
+        "TW",
+        "TH",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "荷蘭聖誕抽籤 App 持續上榜；台灣好市多黑五再度熱搜。",
+    "日本聯名周邊（ちいかわ、JoJo）係新出現。"
+  ],
+  "regions": {
+    "HK": "Gemini 第 1、紅果短劇第 2；Omart 上榜。",
+    "TW": "好市多黑五熱搜 5 千；益生菌、記帳 App 受關注。",
+    "MO": "冇 Google 同維基；App 榜有天氣、AI、短劇。",
+    "JP": "ちいかわ吊飾熱搜 1 萬；Muse、ChatGPT 佔頭位。",
+    "KR": "App 榜 AI 代理、Olive Young 上榜；熱搜多係新聞。",
+    "SG": "Temu、紅果短劇上榜；熱搜多係地鐵火警同球賽。",
+    "TH": "Shopee 12.12、短劇 App 上榜；熱搜多係彩票。",
+    "IN": "Meesho、Blinkit 上榜；熱搜多係彩票同板球。",
+    "GB": "Whatnot、Olio 上榜；Martin Lewis 能源資訊熱搜。",
+    "GB-SCT": "冇 App 同維基數據；熱搜多係天氣同球賽。",
+    "NL": "抽籤 App 上榜：聖誕送禮季。",
+    "US": "Vinted、Whatnot、Temu 上榜；熱搜多係天氣。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "豆包 - 生活工作 AI 助手"
+    ],
+    "TW": [
+      "好 市 多 黑 五 12 4",
+      "益生 菌",
+      "HealthGO 健康夠",
+      "罐頭記帳-簡單天天記帳軟體",
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "WorkBuddy - AI 工作助理"
+    ],
+    "JP": [
+      "セブン ちい かわ チャーム",
+      "ジョジョ 一番くじ",
+      "Sakana AIアプリ - 毎日使えるAIチャット"
+    ],
+    "KR": [
+      "피클: 나만의 AI 에이전트",
+      "올리브영"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "红果短剧 - 好内容多品类随心看"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Blinkit: Groceries & more"
+    ],
+    "GB": [
+      "Whatnot: Shop, Sell, Connect",
+      "Olio",
+      "CrownCards - Trading Cards"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "Whatnot: Shop, Sell, Connect",
+      "Temu: Shop Like a Billionaire"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google；港澳蘇格蘭冇維基",
+    "蘇格蘭冇 App Store 數據",
+    "維基多係人物頁，已略過"
+  ]
+}
