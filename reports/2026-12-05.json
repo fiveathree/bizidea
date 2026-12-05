@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:08:40Z",
+  "headline": "AI 助手、短劇照常霸榜，普發一萬同包裹物流帶動年尾需求",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：ChatGPT、Gemini、Claude 喺港台日韓入頭 20；香港另有豆包、Grok。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇喺台灣排第 1、港澳第 2；泰國 Melolo 第 1、PineDrama 第 4。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ],
+      "score": 4
+    },
+    {
+      "title": "普發一萬消費優惠整合",
+      "idea": "整理普發一萬可用商店同優惠，做懶人包、比價頁或團購。",
+      "evidence": "Google 熱搜：台灣「1 萬 普 發」5 千；MUJI passport 台灣、康是美網購上 App 榜。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "退休同血糖健康內容",
+      "idea": "製作退休規劃同血糖管理入門影片、電子報或長者講座。",
+      "evidence": "Google 熱搜：香港「血糖」1 千、「退休」5 百；台灣「年金」5 千；積金易 App 排第 8。",
+      "regions": [
+        "HK",
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "跨境包裹同集運服務",
+      "idea": "為網店做聖誕檔期集運、代發貨同包裹追蹤通知服務。",
+      "evidence": "新加坡熱搜 ninja van 1 萬；荷蘭 Mijn DHL、PostNL、英國 InPost 上 App 榜。",
+      "regions": [
+        "SG",
+        "NL",
+        "GB"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "港台日韓印英荷 App 榜都有 ChatGPT、Gemini；Muse 喺日英美上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇持續爆紅",
+      "detail": "紅果短劇登港台澳榜；泰國 Melolo、PineDrama 上榜，美國亦有。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾物流同購物",
+      "detail": "荷蘭抽籤 App 同多個快遞 App 上榜；泰國 Shopee 12.12 排第 11。",
+      "regions": [
+        "NL",
+        "GB",
+        "SG",
+        "TH"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 課程、短劇本地化連續多日出現，係長期商機。",
+    "普發一萬、荷蘭聖誕抽籤持續；包裹物流係新出現。",
+    "好市多黑五同日本聯名周邊今日冇再出現。"
+  ],
+  "regions": {
+    "HK": "蔡天鳳熱搜 1 萬；血糖、退休有搜尋；紅果短劇排第 2。",
+    "TW": "股市大跌、普發一萬、年金同時熱搜；紅果短劇第 1。",
+    "MO": "冇 Google 同維基數據；App 榜有天氣同紅果短劇。",
+    "JP": "U-17 世界盃熱搜；Muse、すかいらーく上榜。",
+    "KR": "天氣熱搜 50 萬；Claude、땡겨요上榜。",
+    "SG": "ninja van 熱搜 1 萬；Temu、拼多多上榜。",
+    "TH": "熱搜多係彩票足球；Melolo、Shopee 上榜。",
+    "IN": "熱搜多係板球彩票；Meesho、Blinkit 上榜。",
+    "GB": "熱搜多係娛樂；InPost、Royal Mail 上榜。",
+    "GB-SCT": "只有 Google 熱搜，多係娛樂；冇 App、維基數據。",
+    "NL": "KLM 取消航班熱搜 1 萬；抽籤同快遞 App 上榜。",
+    "US": "熱搜多係體育新聞；Vinted、Temu 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "積金易 (eMPF)",
+      "血糖",
+      "退休",
+      "豆包 - 生活工作 AI 助手",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+    ],
+    "TW": [
+      "1 萬 普 發",
+      "年金",
+      "HealthGO 健康夠",
+      "MUJI passport 台灣",
+      "康是美網購 eShop",
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "WorkBuddy - AI 工作助理"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "すかいらーくアプリ",
+      "築地銀だこ",
+      "Sakana AIアプリ - 毎日使えるAIチャット"
+    ],
+    "KR": [
+      "땡겨요",
+      "쿠펀치",
+      "올리브영",
+      "Trip.com 트립닷컴 - 여행 할인 예약"
+    ],
+    "SG": [
+      "ninja van",
+      "fairprice",
+      "Temu: Shop Like a Billionaire",
+      "红果短剧 - 好内容多品类随心看"
+    ],
+    "TH": [
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Blinkit: Groceries & more",
+      "Myntra - Fashion Shopping App"
+    ],
+    "GB": [
+      "InPost UK",
+      "Royal Mail",
+      "Whatnot: Shop, Sell, Connect",
+      "CrownCards - Trading Cards",
+      "Debenhams"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Mijn DHL",
+      "PostNL",
+      "myDPD",
+      "Joybuy-Don't just buy, Joybuy!"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas",
+      "Temu: Shop Like a Billionaire",
+      "Whatnot: Shop, Sell, Connect"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google；港澳蘇格蘭冇維基",
+    "蘇格蘭冇 App Store",
+    "維基已略過雜訊同成人頁面"
+  ]
+}
