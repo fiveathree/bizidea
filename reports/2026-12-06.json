@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T00:08:31Z",
+  "headline": "AI 助手、短劇照常霸榜，台灣出行購票同香港長者優惠搜尋升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 1、豆包第 12；台灣 Meta AI 第 2、Claude 第 6。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 1、港澳第 2；泰國 Melolo 第 1、PineDrama 第 4。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台灣旅遊同購票攻略",
+      "idea": "做台鐵訂票、景點優惠同演唱會搶票教學，或整理成電子報。",
+      "evidence": "Google 熱搜：台灣「交通部觀光署」5 千、「台鐵」2 千、「拓元售票」1 千；YouBike App 榜第 19。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "香港長者優惠整合",
+      "idea": "整理長者咭優惠同超市折扣，做懶人包、WhatsApp 通知或印刷單張。",
+      "evidence": "Google 熱搜：香港「长 者 咭 计划」5 千、「长者咭计划」1 千、「惠康88折」5 百；萬寧 App 第 6。",
+      "regions": [
+        "HK"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕跨境包裹同集運",
+      "idea": "為網店做聖誕檔期集運、代發貨同包裹追蹤通知服務。",
+      "evidence": "App Store：英國 InPost 第 2、Royal Mail 第 6；荷蘭 Mijn DHL 上榜；泰國 Shopee 12.12。",
+      "regions": [
+        "GB",
+        "NL",
+        "TH"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Meta Muse 日英排第 1；ChatGPT、Gemini、Claude 多地上榜。",
+      "regions": [
+        "JP",
+        "GB",
+        "US",
+        "HK",
+        "TW",
+        "KR"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇喺港台澳領先；泰美有 Melolo、PineDrama 上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物同物流",
+      "detail": "Shopee 12.12、Temu、荷蘭聖尼古拉斯節 App 同包裹 App 一齊上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL",
+        "GB"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手同短劇連續出現，已成長期趨勢。",
+    "普發一萬、黑五熱搜消退；新出現台灣觀光署同香港長者咭。",
+    "包裹物流 App 連續兩日上榜，聖誕前持續。"
+  ],
+  "regions": {
+    "HK": "長者咭計劃熱搜 5 千；惠康88折、萬寧 App 上榜。",
+    "TW": "輝達 2 萬居首；觀光署、台鐵、拓元搜尋高。",
+    "MO": "冇 Google 同維基數據；App 榜有天氣、紅果短劇。",
+    "JP": "天氣熱搜 50 萬；政府給付金同 LINE 外洩受關注。",
+    "KR": "天氣同股價熱搜；重建、AI 助手 App 上榜。",
+    "SG": "熱搜多係足球；Temu、拼多多上 App 榜。",
+    "TH": "熱搜多係足球；Shopee 12.12、短劇上榜。",
+    "IN": "熱搜多係足球；Blinkit、Meesho 上 App 榜。",
+    "GB": "熱搜多係電視同體育；InPost 上榜。",
+    "GB-SCT": "熱搜幾乎全係足球；商業訊號少。",
+    "NL": "抽籤、聖尼古拉斯節 App 同包裹 App 上榜。",
+    "US": "熱搜多係天氣同體育；商業訊號少。"
+  },
+  "hot": {
+    "HK": [
+      "长者咭计划",
+      "惠康88折",
+      "萬寧香港",
+      "豆包 - 生活工作 AI 助手"
+    ],
+    "TW": [
+      "交通部觀光署",
+      "台鐵",
+      "拓元售票",
+      "YouBike微笑單車 官方版",
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "政府給付金",
+      "セカンドストリート｜リユースショップ"
+    ],
+    "KR": [
+      "재건축",
+      "올리브영",
+      "Trip.com 트립닷컴 - 여행 할인 예약"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo",
+      "instarem"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping"
+    ],
+    "GB": [
+      "InPost UK",
+      "Royal Mail",
+      "Whatnot: Shop, Sell, Connect"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "HulpSint - Sinterklaas belt op",
+      "Mijn DHL",
+      "PostNL"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google；港澳蘇格蘭冇維基",
+    "蘇格蘭冇 App Store",
+    "維基已略過首頁、成人頁等雜訊"
+  ]
+}
