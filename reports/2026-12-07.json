@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T00:08:39Z",
+  "headline": "AI 助手、短劇照常霸榜，台灣搶票同年尾包裹需求升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台澳小店開 AI 助手工作坊，教寫文案、回覆客人同整理報表。",
+      "evidence": "App 榜：港 Gemini 第 1；台 Meta AI 第 2、Claude 第 7；澳 Gemini 第 3。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇喺台灣第 1、港澳第 2；泰國 Melolo 第 1；日本 GoodShort 第 10。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台灣搶票同馬拉松行程",
+      "idea": "做演唱會、馬拉松搶票提醒同交通住宿套票，賣予外地粉絲同跑手。",
+      "evidence": "Google 台灣熱搜：拓元、拓元售票各 5000、馬拉松 2000；澳門 App 榜澳門馬拉松第 9。",
+      "regions": [
+        "TW",
+        "MO"
+      ],
+      "score": 3
+    },
+    {
+      "title": "年尾跨境包裹集運",
+      "idea": "提供港台集運、代購同 12.12 優惠整合，幫客人合併運費。",
+      "evidence": "App 榜：英 InPost 第 3；荷 Mijn DHL 第 7；泰 Shopee 12.12 第 6。",
+      "regions": [
+        "GB",
+        "NL",
+        "TH",
+        "HK"
+      ],
+      "score": 3
+    },
+    {
+      "title": "短影片剪輯代工",
+      "idea": "替小店剪產品短片同 Reels，按條收費或月費。",
+      "evidence": "App Store：CapCut 新加坡第 1、澳門第 15、泰國第 15、美國第 15；印度 Edits 第 1。",
+      "regions": [
+        "SG",
+        "MO",
+        "TH",
+        "US",
+        "IN"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse 喺日英美榜上；Claude、Gemini 多地上榜。",
+      "regions": [
+        "JP",
+        "GB",
+        "US",
+        "HK",
+        "TW",
+        "KR"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂台灣；泰國首 4 名有 3 個短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾物流購物",
+      "detail": "英荷物流 App 上榜；泰國 Shopee 12.12、荷蘭抽禮物 App 上榜。",
+      "regions": [
+        "GB",
+        "NL",
+        "TH"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手同短劇連續出現，仍然係最穩陣題材。",
+    "台灣拓元搶票係新出現；上星期係旅遊購票。",
+    "普發一萬、長者優惠今日冇再上榜。"
+  ],
+  "regions": {
+    "HK": "天氣熱搜 2 萬；Gemini、紅果短劇上榜。",
+    "TW": "拓元搶票各 5000；馬拉松 2000；壽司郎上榜。",
+    "MO": "冇 Google 數據；App 榜有澳門馬拉松。",
+    "JP": "振袖熱搜 2000；Muse、短劇 App 上榜。",
+    "KR": "天氣熱搜 50 萬；Claude、DramaBox 上榜。",
+    "SG": "飲料容器回收熱搜 1 萬；CapCut、Temu 上榜。",
+    "TH": "短劇 App 佔榜首；Shopee 12.12 上榜。",
+    "IN": "熱搜多係彩票同球賽；Blinkit、Meesho 上榜。",
+    "GB": "熱搜多係娛樂；InPost、Royal Mail 上榜。",
+    "GB-SCT": "熱搜以球賽娛樂為主；聖誕卡 500。",
+    "NL": "太陽能熱搜 2000；抽禮物 App 上榜。",
+    "US": "熱搜幾乎全係體育；Muse、Vinted 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "Google Gemini",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "萬寧香港",
+      "豆包 - 生活工作 AI 助手"
+    ],
+    "TW": [
+      "拓元售票",
+      "馬拉松",
+      "Claude by Anthropic",
+      "紅果短劇 - 好內容多品類隨心看",
+      "MUJI passport 台灣",
+      "台灣壽司郎"
+    ],
+    "MO": [
+      "Macao Marathon 澳門馬拉松",
+      "Google Gemini",
+      "CapCut：影片與照片編輯器"
+    ],
+    "JP": [
+      "振袖",
+      "Muse from Meta",
+      "GoodShort(グッドショート)-ショートドラマいつでも",
+      "マツキヨココカラ公式アプリ"
+    ],
+    "KR": [
+      "듀오링고(Duolingo): 언어 학습",
+      "DramaBox - 영화와 숏폼 드라마",
+      "Claude by Anthropic"
+    ],
+    "SG": [
+      "beverage container return scheme",
+      "CapCut: Video & Photo Editor",
+      "roast goose"
+    ],
+    "TH": [
+      "Melolo - Short Movie & TV",
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "รถเก่าแลกรถ ev"
+    ],
+    "IN": [
+      "Edits: Video Editor",
+      "Meesho: Online Shopping",
+      "Blinkit: Groceries & more"
+    ],
+    "GB": [
+      "InPost UK",
+      "Royal Mail",
+      "snow forecast uk",
+      "FlickReels - AI Story & Drama"
+    ],
+    "GB-SCT": [
+      "christmas card"
+    ],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "HulpSint - Sinterklaas belt op",
+      "zonnestroom",
+      "Mijn DHL"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "CapCut: Video & Photo Editor",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google；港澳蘇格蘭冇維基",
+    "蘇格蘭 App Store 冇數據",
+    "已略過新聞、選舉同成人頁面雜訊"
+  ]
+}
