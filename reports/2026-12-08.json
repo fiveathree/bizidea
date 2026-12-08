@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:08:39Z",
+  "headline": "AI 助手、短劇霸榜，12.12 購物同二手交易升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 1；台灣 Claude 第 6；日本 ChatGPT 第 2。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "GB"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇香港第 2、台灣第 1、澳門第 2；泰國 Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁或團購代購。",
+      "evidence": "App Store：泰國 Shopee 12.12 上榜、TikTok Shop 第 3；新加坡 Temu 第 2。",
+      "regions": [
+        "TH",
+        "SG"
+      ],
+      "score": 3
+    },
+    {
+      "title": "二手同收藏卡交易",
+      "idea": "教人喺 Vinted、Whatnot 開店，或做收藏卡鑑定同代售服務。",
+      "evidence": "英國 App Store：CrownCards 第 13、Whatnot 第 14；etsy sellers 熱搜 5 千。",
+      "regions": [
+        "GB",
+        "US"
+      ],
+      "score": 3
+    },
+    {
+      "title": "台灣股市入門教育內容",
+      "idea": "做「大跌點睇」嘅指數入門短片或電子報，只講教育內容。",
+      "evidence": "Google Trends 台灣：台股大跌 1 萬、加權指數 1 萬、股票 2 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 2
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse、ChatGPT、Claude、Gemini 喺日英荷美 App 榜齊上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂港台澳，泰、日、韓、英、美都有短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP",
+        "KR",
+        "GB",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "Shopee 12.12、Temu、荷蘭抽籤 App 一齊上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL",
+        "GB"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手同短劇連續多日出現，係長期題材。",
+    "年尾物流 App 今日淡出；新出現 12.12 購物同二手卡交易。",
+    "台灣搶票、長者優惠今日冇再上榜。"
+  ],
+  "regions": {
+    "HK": "明天的天氣 2 萬熱搜；Gemini 第 1。",
+    "TW": "台股大跌、加權指數各 1 萬；紅果短劇、MUJI 上榜。",
+    "MO": "冇 Google 數據；App 榜有天氣、馬拉松。",
+    "JP": "給付金、年金各 1 萬；Muse 第 1。",
+    "KR": "天氣 10 萬；配當 5 千；短劇上榜。",
+    "SG": "Temu、拼多多上榜；ERP 2.0 熱搜 2 千。",
+    "TH": "Shopee 12.12、TikTok Shop 上榜。",
+    "IN": "熱搜多係板球；Meesho 等電商上榜。",
+    "GB": "etsy sellers 5 千；Whatnot 上榜。",
+    "GB-SCT": "熱搜只有足球同新聞；冇 App 同維基數據。",
+    "NL": "抽籤 App 上榜；熱搜有家用電池。",
+    "US": "熱搜多係體育同新聞；Vinted、短劇 App 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "八達通"
+    ],
+    "TW": [
+      "台股大跌",
+      "加權指數",
+      "紅果短劇 - 好內容多品類隨心看",
+      "MUJI passport 台灣"
+    ],
+    "MO": [],
+    "JP": [
+      "給付金",
+      "年金",
+      "ReelShort - オリジナル短尺ドラマ見放題",
+      "すかいらーくアプリ"
+    ],
+    "KR": [
+      "배당",
+      "피클: 나만의 AI 에이전트",
+      "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    ],
+    "SG": [
+      "erp 2.0",
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Blinkit: Groceries & more"
+    ],
+    "GB": [
+      "etsy sellers",
+      "Whatnot: Shop, Sell, Connect",
+      "CrownCards - Trading Cards",
+      "IKEA"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "thuisbatterij"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 數據",
+    "港澳蘇格蘭冇維基；已略過雜訊頁"
+  ]
+}
