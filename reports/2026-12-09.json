@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:15:00Z",
+  "headline": "AI 助手、短劇繼續霸榜，12.12 購物同日本餐廳訂位升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 2；台灣 Claude 第 6；日本 Muse 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 1、澳門第 2、香港第 4；泰國 Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁或團購代購。",
+      "evidence": "App Store：泰國 TikTok Shop 第 3、Shopee 12.12 第 7；新加坡 Temu 第 2。",
+      "regions": [
+        "TH",
+        "SG",
+        "IN"
+      ],
+      "score": 3
+    },
+    {
+      "title": "二手同收藏卡交易",
+      "idea": "教人喺 Vinted、Whatnot 開店，或做收藏卡鑑定同代售。",
+      "evidence": "App Store：英國 CrownCards 第 9、Whatnot 第 10；美國 Vinted 第 5。",
+      "regions": [
+        "GB",
+        "US"
+      ],
+      "score": 3
+    },
+    {
+      "title": "日本餐廳訂位代辦",
+      "idea": "為港台遊客代訂日本熱門餐廳，附中文點餐同優惠資訊。",
+      "evidence": "App Store：台灣 Tabelog 第 18；日本 ホットペッパーグルメ 第 11、はま楽 第 7。",
+      "regions": [
+        "TW",
+        "JP"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse、ChatGPT、Claude、Gemini 喺多數地區 App 榜齊上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂港台澳，泰、日、韓、美都有短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP",
+        "KR",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "Shopee 12.12、Temu、TikTok Shop 同荷蘭抽籤 App 上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "IN",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手同短劇連續多日出現，係長期題材。",
+    "12.12 購物、二手卡交易連續上榜；台股大跌熱搜今日消失。",
+    "日本餐廳訂位 App 今日新出現。"
+  ],
+  "regions": {
+    "HK": "彩票 5 千熱搜；Gemini 第 2、紅果短劇第 4。",
+    "TW": "颱風 10 萬熱搜；紅果短劇第 1。",
+    "MO": "冇 Google 數據；紅果短劇第 2。",
+    "JP": "扶養家族 5 千熱搜；Muse 第 1、短劇 App 上榜。",
+    "KR": "天氣 20 萬熱搜；Claude 第 2。",
+    "SG": "DBS 代幣 5 千熱搜；Temu 第 2。",
+    "TH": "Shopee 12.12 上榜；Melolo 第 1。",
+    "IN": "熱搜多係板球同股市；Meesho、Myntra 等電商上榜。",
+    "GB": "電力短缺熱搜 2 萬；Whatnot 上榜。",
+    "GB-SCT": "熱搜多係足球同娛樂；冇 App 同維基數據。",
+    "NL": "能源合約熱搜 2 千；抽籤 App 第 2。",
+    "US": "熱搜多係體育；Vinted 第 5、短劇 App 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "餐券",
+      "積金易 (eMPF)"
+    ],
+    "TW": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Claude by Anthropic",
+      "MUJI passport 台灣",
+      "Tabelog Japan－日本餐廳探索、訂位與評價"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "扶養家族",
+      "ホットペッパーグルメ",
+      "はま楽",
+      "ReelShort - オリジナル短尺ドラマ見放題"
+    ],
+    "KR": [
+      "듀오링고(Duolingo): 언어 학습",
+      "유니브 AI - 강의 녹음·PDF 요약·퀴즈",
+      "DramaWave -일본 / 한국 / 인기 단편 드라마"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "pm awas yojana"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "Vinted: Shop & sell pre-loved"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "energiecontract",
+      "Lootjestrekken.nl | Drawnames",
+      "Pickle: Recipe & Meal Planner"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 數據",
+    "港澳蘇格蘭冇維基；已略過雜訊頁"
+  ]
+}
