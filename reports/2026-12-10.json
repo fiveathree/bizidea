@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:08:21Z",
+  "headline": "AI 助手、短劇、12.12 購物同二手交易繼續上榜",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 2；台灣 Claude 第 6；日本 Muse 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 1、香港第 4、澳門第 4；泰國 Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁或團購代購。",
+      "evidence": "App Store：泰國 TikTok Shop 第 3、Shopee 12.12 第 7；新加坡 Temu 第 2。",
+      "regions": [
+        "TH",
+        "SG",
+        "IN"
+      ],
+      "score": 3
+    },
+    {
+      "title": "二手同收藏卡交易",
+      "idea": "教人喺 Vinted、Whatnot 開店，或做收藏卡鑑定同代售。",
+      "evidence": "App Store：英國 CrownCards 第 9、Whatnot 第 13；美國 Vinted 第 5。",
+      "regions": [
+        "GB",
+        "US"
+      ],
+      "score": 3
+    },
+    {
+      "title": "日本餐廳訂位代辦",
+      "idea": "為港台遊客代訂日本熱門餐廳，附中文點餐同優惠資訊。",
+      "evidence": "App Store：台灣 Tabelog 第 20、南韓第 18；日本 ホットペッパー 第 10。",
+      "regions": [
+        "TW",
+        "KR",
+        "JP"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse、ChatGPT、Claude、Gemini 喺多數地區 App 榜齊上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登頂台灣，泰、日、美都有短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "JP",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "Shopee 12.12、Temu、TikTok Shop 同荷蘭抽籤 App 上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "IN",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇同 12.12 購物連續多日上榜，係長期題材。",
+    "二手卡交易、日本餐廳訂位 App 連續出現。",
+    "颱風、能源合約熱搜今日已冇再現。"
+  ],
+  "regions": {
+    "HK": "天氣 5 千熱搜；Gemini 第 2、紅果短劇第 4。",
+    "TW": "天氣 5 萬熱搜；紅果短劇第 1、消費券 2 千。",
+    "MO": "冇 Google 數據；紅果短劇第 4。",
+    "JP": "天氣 20 萬熱搜；Muse 第 1、短劇 App 上榜。",
+    "KR": "天氣 50 萬熱搜；AI 助手 App 排第 1。",
+    "SG": "Temu 第 2；馬爾代夫熱搜 5 千。",
+    "TH": "Melolo 第 1；Shopee 12.12 第 7。",
+    "IN": "Meesho、Myntra 等電商上榜；多係板球熱搜。",
+    "GB": "Muse 第 1；CrownCards 第 9。",
+    "GB-SCT": "熱搜多係足球；冇 App 同維基數據。",
+    "NL": "Muse 第 1；家用電池熱搜 2 千。",
+    "US": "熱搜多係體育；Vinted 第 5、短劇 App 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Google Gemini",
+      "Manus AI",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "積金易 (eMPF)"
+    ],
+    "TW": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Claude by Anthropic",
+      "消费 券",
+      "Tabelog Japan－日本餐廳探索、訂位與評價",
+      "Trip.com - 酒店機票高鐵預訂平台"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "はま楽",
+      "GoodShort(グッドショート)-ショートドラマいつでも",
+      "ミリオン-ショートドラマ見放題人気ドラマアプリMillion"
+    ],
+    "KR": [
+      "피클: 나만의 AI 에이전트",
+      "듀오링고(Duolingo): 언어 학습",
+      "타베로그 Tabelog - 일본 현지 맛집 찾기"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo",
+      "maldives"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "Nykaa Fashion - Shopping App"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "Vinted: Shop & sell pre-loved"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "thuisbatterij"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 數據",
+    "港澳蘇格蘭冇維基；已略過雜訊頁"
+  ]
+}
