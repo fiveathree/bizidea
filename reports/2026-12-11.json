@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:08:34Z",
+  "headline": "AI 助手、短劇、12.12 購物同二手卡交易持續上榜",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 4、Manus 第 7；台灣 Claude 第 5；日本 ChatGPT 第 2",
+      "regions": [
+        "HK",
+        "TW",
+        "JP"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 4、澳門第 4、香港第 8；泰國 Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁或團購代購。",
+      "evidence": "App Store：泰國 TikTok Shop 第 2、Shopee 12.12 第 6；新加坡 Temu 第 3。",
+      "regions": [
+        "TH",
+        "SG",
+        "IN"
+      ],
+      "score": 3
+    },
+    {
+      "title": "二手同收藏卡交易",
+      "idea": "教人喺 Vinted、Whatnot 開店，或做收藏卡鑑定同代售。",
+      "evidence": "App Store：英國 CrownCards 第 9、Whatnot 第 14；美國 Vinted 第 5。",
+      "regions": [
+        "GB",
+        "US"
+      ],
+      "score": 3
+    },
+    {
+      "title": "機票酒店比價攻略",
+      "idea": "做年尾機票、酒店比價懶人包，同 Trip.com 優惠整合。",
+      "evidence": "台灣熱搜「華航」「長榮航空」各 2 千；南韓 Trip.com 第 10；泰國第 12。",
+      "regions": [
+        "TW",
+        "KR",
+        "TH"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse、Claude、Gemini 喺各地 App 榜齊上榜，多地排頭十。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇、Melolo、PineDrama 喺港台澳泰美榜上有名。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "Shopee 12.12、Temu、TikTok Shop 同荷蘭抽籤 App 上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇同 12.12 購物連續多日上榜。",
+    "二手卡交易 App 連續出現。",
+    "日本餐廳訂位 App 今日跌出榜，航空旅遊新出現。"
+  ],
+  "regions": {
+    "HK": "天文台 2 萬熱搜；Gemini 第 4、紅果短劇第 8。",
+    "TW": "天氣 2 萬熱搜；紅果短劇第 4、Claude 第 5。",
+    "MO": "冇 Google 數據；紅果短劇第 4。",
+    "JP": "藝人熱搜為主；ChatGPT 第 2、ホットペッパー第 8。",
+    "KR": "熱搜多係時事；麥當勞第 3、Trip.com 第 10。",
+    "SG": "樟宜機場熱搜 1 萬；Temu 第 3。",
+    "TH": "Melolo 第 1；Shopee 12.12 第 6。",
+    "IN": "天氣 50 萬熱搜；Meesho、Myntra 等電商上榜。",
+    "GB": "Muse 第 1；CrownCards 第 9。",
+    "GB-SCT": "熱搜多係足球；冇 App 同維基數據。",
+    "NL": "Muse 第 1；抽籤 App 第 5。",
+    "US": "熱搜多係體育；Vinted 第 5、PineDrama 第 11"
+  },
+  "hot": {
+    "HK": [
+      "Google Gemini",
+      "Manus AI",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+    ],
+    "TW": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "Claude by Anthropic",
+      "華航",
+      "長榮航空",
+      "飛比 - 購物比價、團購、惜食福袋、集點 - Feebee"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "はま楽",
+      "Rakuten Fashion ファッション通販も楽天で！"
+    ],
+    "KR": [
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "듀오링고(Duolingo): 언어 학습",
+      "쿠펀치"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo"
+    ],
+    "TH": [
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "Trip.com: Flight, Hotel, Train"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "Nykaa Fashion - Shopping App"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "flights"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas",
+      "Whatnot: Shop, Sell, Connect"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 數據",
+    "港澳蘇格蘭冇維基；已略過雜訊頁"
+  ]
+}
