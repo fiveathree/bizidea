@@ -6,7 +6,7 @@
     {
       "title": "中小企 AI 應用課程",
       "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
-      "evidence": "App Store：香港 Gemini 第 4、Manus 第 7；台灣 Claude 第 5；日本 ChatGPT 第 2",
+      "evidence": "香港 Gemini 第 4、Manus 第 7；台灣 Claude 第 5；日本 ChatGPT 第 2",
       "regions": [
         "HK",
         "TW",
@@ -113,7 +113,7 @@
     "GB": "Muse 第 1；CrownCards 第 9。",
     "GB-SCT": "熱搜多係足球；冇 App 同維基數據。",
     "NL": "Muse 第 1；抽籤 App 第 5。",
-    "US": "熱搜多係體育；Vinted 第 5、PineDrama 第 11"
+    "US": "體育熱搜為主；Vinted 第 5、PineDrama 第 11"
   },
   "hot": {
     "HK": [
