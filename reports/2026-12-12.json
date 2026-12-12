@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:08:36Z",
+  "headline": "AI 助手、短劇、12.12 購物續旺，台股大跌帶旺理財教育",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "香港 Gemini 第 4；台灣 Claude Duet 第 2；日本 ChatGPT 第 4；南韓 AI 代理第 3",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 4、澳門第 5、香港第 6；泰國 Melolo 第 3、PineDrama 第 6。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁、團購或代購服務。",
+      "evidence": "App Store：泰國 TikTok Shop 第 2、Shopee 12.12 第 9；新加坡 Temu 第 4。",
+      "regions": [
+        "TH",
+        "SG",
+        "HK"
+      ],
+      "score": 4
+    },
+    {
+      "title": "台股教育內容",
+      "idea": "做大跌後點樣睇 ETF 同分散風險嘅入門短片或電子報（只講教育）。",
+      "evidence": "Google 熱搜台灣「台股」5 千（第 3）、「00934」5 千（第 4）、「台 股 大 跌」5 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕交換禮物抽籤",
+      "idea": "做公司或親友聖誕交換禮物抽籤、預算建議同禮物包裝服務。",
+      "evidence": "App Store：荷蘭 Drawnames 抽籤 App 第 5；英國 Ticketmaster 第 8。",
+      "regions": [
+        "NL",
+        "GB"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Gemini、Claude、ChatGPT 喺各地 App 榜多數排頭十。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇、Melolo、PineDrama 喺港台澳泰美榜上有名。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "Shopee 12.12、Temu、TikTok Shop 同荷蘭抽籤 App 上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇同 12.12 購物連續多日上榜。",
+    "二手卡交易 App 連續出現，今日 Vinted 仍第 5。",
+    "台股大跌熱搜新出現；日本餐廳訂位 App 重上榜。"
+  ],
+  "regions": {
+    "HK": "天氣提示 2 萬熱搜；Gemini 第 4、紅果短劇第 6。",
+    "TW": "台股熱搜多；Claude Duet 第 2、紅果第 4。",
+    "MO": "冇 Google 數據；紅果短劇第 5。",
+    "JP": "藝人熱搜為主；ChatGPT 第 4、すかいらーく第 6。",
+    "KR": "熱搜多係時事；AI 代理第 3、Trip.com 第 10。",
+    "SG": "CPF 騙案熱搜 1 萬；Temu 第 4。",
+    "TH": "TikTok Shop 第 2；Shopee 第 9。",
+    "IN": "天氣 50 萬熱搜；Meesho、Myntra 等電商上榜。",
+    "GB": "Muse 第 1；Ticketmaster 第 8。",
+    "GB-SCT": "熱搜多係足球；冇 App 同維基數據。",
+    "NL": "Muse 第 1；抽籤 App 第 5。",
+    "US": "體育熱搜為主；Vinted 第 5。"
+  },
+  "hot": {
+    "HK": [
+      "Google Gemini",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "自助餐"
+    ],
+    "TW": [
+      "Claude Duet by Anthropic",
+      "Claude by Anthropic",
+      "紅果短劇 - 好內容多品類隨心看",
+      "台股",
+      "00934",
+      "Hi-Life VIP"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ChatGPT",
+      "すかいらーくアプリ",
+      "はま楽",
+      "ホットペッパーグルメ"
+    ],
+    "KR": [
+      "피클: 나만의 AI 에이전트",
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "듀오링고(Duolingo): 언어 학습"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire"
+    ],
+    "TH": [
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "Trip.com: Flight, Hotel, Train"
+    ],
+    "IN": [],
+    "GB": [
+      "Ticketmaster－Buy, Sell Tickets",
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Pickle: Recipe & Meal Planner"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 同維基數據",
+    "港澳冇維基；已略過雜訊頁"
+  ]
+}
