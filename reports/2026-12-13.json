@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:08:09Z",
+  "headline": "AI 助手、短劇、聖誕抽籤續旺，台灣寒流帶旺保暖需求",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "香港 Gemini 第 4；台灣 Claude Duet 第 2；日本 ChatGPT 第 4；新加坡 Claude Duet 第 1",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "SG"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 4、澳門第 5、香港第 6；泰國 Melolo 第 3、PineDrama 第 6。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁、團購或代購服務。",
+      "evidence": "App Store：泰國 TikTok Shop 第 2、Shopee 12.12 第 9；新加坡 Temu 第 4。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL"
+      ],
+      "score": 4
+    },
+    {
+      "title": "聖誕交換禮物服務",
+      "idea": "做公司或親友聖誕交換禮物抽籤、預算建議同禮物包裝服務。",
+      "evidence": "App Store：荷蘭 Drawnames 抽籤 App 第 4；英國 Ticketmaster 第 8、CrownCards 第 9。",
+      "regions": [
+        "NL",
+        "GB"
+      ],
+      "score": 3
+    },
+    {
+      "title": "冬季保暖同天氣商品",
+      "idea": "預售保暖衣物、暖爐同防寒用品，配合寒流同聖誕暴雪預報推廣。",
+      "evidence": "Google 熱搜：台灣冬至冷空氣預報 2 千；英國聖誕暴雪預報 5 千。",
+      "regions": [
+        "TW",
+        "GB"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse、Claude Duet、Gemini 喺多數地區 App 榜頭十。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇、Melolo、PineDrama 喺港台澳泰美榜上有名。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "12.12 電商、聖誕抽籤同票務 App 一齊上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL",
+        "GB"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇、12.12 購物連續多日上榜。",
+    "荷蘭抽籤 App 同英國 Ticketmaster 連續出現。",
+    "台股熱搜今日退場；寒流同聖誕天氣預報新出現。"
+  ],
+  "regions": {
+    "HK": "天氣同足球熱搜為主；Gemini 第 4、紅果短劇第 6。",
+    "TW": "寒流同台股熱搜；Claude Duet 第 2。",
+    "MO": "冇 Google 數據；紅果短劇第 5。",
+    "JP": "大雨警報 20 萬熱搜；ChatGPT 第 4。",
+    "KR": "熱搜多係時事；Trip.com 第 10。",
+    "SG": "天氣足球熱搜；Claude Duet 第 1。",
+    "TH": "足球熱搜為主；TikTok Shop 第 2。",
+    "IN": "天氣 100 萬熱搜；Meesho 等電商上榜。",
+    "GB": "熱搜有聖誕暴雪預報；Ticketmaster 第 8。",
+    "GB-SCT": "熱搜多係足球；冇 App 同維基數據。",
+    "NL": "Muse 第 1；Drawnames 抽籤 App 第 4。",
+    "US": "體育熱搜為主；PineDrama、Vinted 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "Google Gemini",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+    ],
+    "TW": [
+      "Claude Duet by Anthropic",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Hi-Life VIP",
+      "麥當勞APP",
+      "油價",
+      "消費券"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ChatGPT",
+      "すかいらーくアプリ",
+      "はま楽",
+      "ホットペッパーグルメ",
+      "DAISOアプリ"
+    ],
+    "KR": [
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "듀오링고(Duolingo): 언어 학습",
+      "맥도날드"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Claude Duet by Anthropic"
+    ],
+    "TH": [
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "Trip.com: Flight, Hotel, Train"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App"
+    ],
+    "GB": [
+      "Ticketmaster－Buy, Sell Tickets",
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "met office christmas blizzard forecast"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Joybuy-Don't just buy, Joybuy!"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 同維基數據",
+    "港澳冇維基；已略過雜訊頁"
+  ]
+}
