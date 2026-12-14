@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:08:19Z",
+  "headline": "AI 助手、短劇再霸榜，12.12 購物同聖誕送禮持續",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "App Store：香港 Gemini 第 2、台灣 Claude Duet 第 2、日本 ChatGPT 第 4。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "App Store：紅果短劇台灣第 3、香港第 4、澳門第 5；泰國 PineDrama 第 2、Melolo 第 3。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH"
+      ],
+      "score": 4
+    },
+    {
+      "title": "12.12 跨境優惠整合",
+      "idea": "整理 12.12 平台優惠，做比價頁、團購或代購服務。",
+      "evidence": "App Store：泰國 TikTok Shop 第 4、Shopee 12.12 第 7；新加坡 Temu 第 3。",
+      "regions": [
+        "TH",
+        "SG"
+      ],
+      "score": 4
+    },
+    {
+      "title": "演唱會周邊行程服務",
+      "idea": "替歌迷安排演唱會交通、住宿同應援物套餐，主打港台跨境追星。",
+      "evidence": "Google 熱搜：台灣「拓元」1 萬、「新北耶誕城演唱會卡司」5 千；荷蘭 EVENTIM 第 5。",
+      "regions": [
+        "TW",
+        "NL"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕交換禮物服務",
+      "idea": "做公司或親友聖誕交換禮物抽籤、預算建議同禮物包裝服務。",
+      "evidence": "App Store：荷蘭 Drawnames 第 6、Douglas 香水店第 7；英國 CrownCards 第 5。",
+      "regions": [
+        "NL",
+        "GB"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse 喺港台日韓英荷美排第 1 或 2，Claude Duet、Gemini 亦上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "KR",
+        "SG",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "紅果短劇登陸港台澳；泰國 PineDrama、Melolo 入頭 3。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US"
+      ]
+    },
+    {
+      "title": "年尾購物季",
+      "detail": "12.12 電商、聖誕抽籤同票務 App 一齊上榜。",
+      "regions": [
+        "TH",
+        "SG",
+        "NL",
+        "GB",
+        "TW"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇、12.12 購物連續多日上榜。",
+    "荷蘭抽籤 App 同票務類連續出現。",
+    "台灣寒流同英國聖誕暴雪熱搜今日退場；演唱會票務新出現。"
+  ],
+  "regions": {
+    "HK": "天氣同足球熱搜為主；Muse 第 1、Gemini 第 2。",
+    "TW": "天氣同拓元搶票熱搜；Claude Duet 第 2。",
+    "MO": "冇 Google 數據；紅果短劇第 5。",
+    "JP": "賽馬足球熱搜；Claude Duet 第 2。",
+    "KR": "三星、足球熱搜；Claude Duet 第 3。",
+    "SG": "足球熱搜；Temu 第 3。",
+    "TH": "足球熱搜；TikTok Shop 第 4。",
+    "IN": "天氣板球熱搜；Meesho 第 10。",
+    "GB": "UFC 同拳賽熱搜；CrownCards 第 5。",
+    "GB-SCT": "熱搜多係足球同娛樂；冇 App 同維基數據。",
+    "NL": "足球熱搜；Drawnames 第 6。",
+    "US": "UFC 熱搜；Vinted 第 5。"
+  },
+  "hot": {
+    "HK": [
+      "Google Gemini",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫"
+    ],
+    "TW": [
+      "Claude Duet by Anthropic",
+      "紅果短劇 - 好內容多品類隨心看",
+      "拓元",
+      "新北耶誕城演唱會卡司",
+      "Hi-Life VIP"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看"
+    ],
+    "JP": [
+      "ChatGPT",
+      "はま楽",
+      "すかいらーくアプリ",
+      "ホットペッパーグルメ",
+      "ケンタッキーフライドチキン"
+    ],
+    "KR": [
+      "Claude Duet by Anthropic",
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "듀오링고(Duolingo): 언어 학습",
+      "맥도날드"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Claude Duet by Anthropic"
+    ],
+    "TH": [
+      "TikTok Shop",
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "Shopee 12.12 ลดใหญ่วันเกิด"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "M&S - Fashion, Food & Homeware"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "EVENTIM NL/BE",
+      "Parfumerie Douglas"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "澳門冇 Google 數據",
+    "蘇格蘭冇 App Store 同維基",
+    "港澳冇維基；已略過雜訊頁"
+  ]
+}
