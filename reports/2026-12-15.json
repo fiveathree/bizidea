@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T00:08:25.921Z",
+  "headline": "Meta Muse 喺多國登頂，AI、短劇同聖誕禮品需求持續",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "為港台澳中小企開 AI 助手實戰班，教寫文案、客服同整理報表。",
+      "evidence": "Muse 喺港、台、日、英、美 App 榜第 1；Gemini、ChatGPT 多地上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "SG",
+        "GB",
+        "US"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "替短劇平台做繁中字幕、粵語配音同廣告短片剪輯。",
+      "evidence": "紅果短劇港第 3、台第 2、澳第 3；日 GoodShort、英 FlickReels 上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "JP",
+        "GB",
+        "US",
+        "TH",
+        "KR"
+      ],
+      "score": 4
+    },
+    {
+      "title": "聖誕交換禮物套裝",
+      "idea": "預備 100–300 元小禮物套裝，配抽籤玩法賣畀公司同學校。",
+      "evidence": "荷蘭 App 榜「Lootjestrekken.nl | Drawnames」第 6、Douglas 第 4。",
+      "regions": [
+        "NL",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "流星雨觀星活動",
+      "idea": "搞觀星團、攝影班，或賣觀星入門套裝同星圖 App 教學。",
+      "evidence": "台灣「雙子座流星雨時間」1 千；日本「流星群 2026」、泰國流星雨各 2 千。",
+      "regions": [
+        "TW",
+        "JP",
+        "TH"
+      ],
+      "score": 3
+    },
+    {
+      "title": "日本聯名玩具代購",
+      "idea": "代購日本麥當勞聯名玩具同餐廳優惠券，賣畀港台收藏者。",
+      "evidence": "日本熱搜「マクドナルド コラボ」2 萬；はま寿司、ホットペッパーグルメ App 上榜。",
+      "regions": [
+        "JP"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "Muse 登頂",
+      "detail": "Muse 喺港、台、日、韓、英、荷、美 App 榜第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL",
+        "US",
+        "SG"
+      ]
+    },
+    {
+      "title": "Meta 服務當機",
+      "detail": "WhatsApp、Instagram 當機熱搜：港星英各 2 萬、韓 1 萬。",
+      "regions": [
+        "HK",
+        "SG",
+        "GB",
+        "KR",
+        "TH",
+        "NL"
+      ]
+    },
+    {
+      "title": "聖誕同年尾購物",
+      "detail": "荷蘭抽籤 App、泰國 Shopee 12.12、台灣酷澎 12.12 同時上榜。",
+      "regions": [
+        "NL",
+        "TH",
+        "TW"
+      ]
+    }
+  ],
+  "watch": [
+    "AI 助手、短劇連續多日上榜，Muse 今日再升至多國第 1。",
+    "荷蘭抽籤 App 連續出現；12.12 購物熱度仍喺台泰榜。",
+    "演唱會、台股熱搜退場；Meta 當機同流星雨新出現。"
+  ],
+  "regions": {
+    "HK": "Meta 當機熱搜 2 萬，Muse 登頂，短劇第 3。",
+    "TW": "Muse 第 1，紅果短劇第 2，流星雨有搜尋。",
+    "MO": "冇 Google 數據；App 榜 AI 同短劇上榜。",
+    "JP": "麥當勞聯名熱搜 2 萬，Muse 同 AI App 領先。",
+    "KR": "短劇 App 三款上榜，IG 錯誤熱搜 1 萬。",
+    "SG": "WhatsApp 當機 2 萬，AI 同剪片 App 上榜。",
+    "TH": "Shopee 12.12 同短劇上榜，流星雨熱搜 2 千。",
+    "IN": "購物 App 多款上榜，維基多雜訊。",
+    "GB": "Instagram 當機 2 萬，卡牌同二手 App 上榜。",
+    "GB-SCT": "冇 App 同維基數據，熱搜多新聞。",
+    "NL": "聖誕抽籤 App 第 6，Vinted 同禮品店上榜。",
+    "US": "NFL 同新聞熱搜多，Vinted、短劇 App 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "Muse from Meta",
+      "Google Gemini",
+      "紅果短劇 - 好內容多品類隨心看",
+      "豆包 - 生活工作 AI 助手",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "大家 樂 蛇 羹",
+      "蛇羹",
+      "KODAK Memory Link"
+    ],
+    "TW": [
+      "Muse from Meta",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Claude by Anthropic",
+      "GigSky: eSIM + Global Coverage",
+      "雙子座流星雨時間",
+      "Star Walk 2 Plus: 觀星的應用 AR",
+      "ChatGPT",
+      "消費券",
+      "Coupang 酷澎購物 - 12.12年終盛典"
+    ],
+    "MO": [
+      "Muse：AI 個人助理",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Google Gemini",
+      "Meta AI",
+      "澳門智慧教學"
+    ],
+    "JP": [
+      "マクドナルド コラボ",
+      "流星群 2026",
+      "Claude Duet by Anthropic",
+      "GoodShort(グッドショート)-ショートドラマいつでも",
+      "ChatGPT",
+      "ホットペッパーグルメ",
+      "はま寿司",
+      "マツキヨココカラ公式アプリ",
+      "Muse from Meta"
+    ],
+    "KR": [
+      "DramaWave -일본 / 한국 / 인기 단편 드라마",
+      "NetShort - 인기 드라마 및 TV 프로그램",
+      "DramaBox - 영화와 숏폼 드라마",
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "듀오링고(Duolingo): 언어 학습",
+      "캐치테이블",
+      "ICN SMARTPASS (인천공항 스마트패스)",
+      "CapCut: 사진 및 동영상 에디터"
+    ],
+    "SG": [
+      "ChatGPT",
+      "Claude Duet by Anthropic",
+      "Muse from Meta",
+      "IKEA – Home furnishings",
+      "CapCut: Video & Photo Editor",
+      "Edits: Video Editor"
+    ],
+    "TH": [
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "DramaWave - Dramas & Reels",
+      "Shopee 12.12 ลดใหญ่วันเกิด",
+      "TikTok Shop",
+      "ฝนดาวตกวันนี้",
+      "ChatGPT",
+      "ความหนาวเย็น"
+    ],
+    "IN": [
+      "Edits: Video Editor",
+      "Meesho: Online Shopping",
+      "Blinkit: Groceries & more",
+      "Myntra - Fashion Shopping App",
+      "Flipkart - Online Shopping App",
+      "ChatGPT",
+      "Claude by Anthropic"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "Vinted: Shop & sell pre-loved",
+      "FlickReels - AI Story & Drama",
+      "BlinkDrama - HD Short Dramas",
+      "M&S - Fashion, Food & Homeware",
+      "InPost UK",
+      "CapCut: Video & Photo Editor",
+      "tube strikes"
+    ],
+    "GB-SCT": [
+      "edinburgh weather",
+      "how much emergency cash uk"
+    ],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Parfumerie Douglas",
+      "Vinted: tweedehandsplatform",
+      "witte kerst",
+      "droomvlucht efteling",
+      "Woolsocks: The money app",
+      "Joybuy-Don't just buy, Joybuy!",
+      "vanHaren Schoenen",
+      "zorgtoeslag",
+      "Action"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas",
+      "Claude by Anthropic",
+      "ChatGPT",
+      "DICK’S Sporting Goods",
+      "CapCut: Video & Photo Editor",
+      "Muse from Meta",
+      "el nino winter snow states",
+      "TikTok Pro - Events"
+    ]
+  },
+  "caveats": [
+    "蘇格蘭冇 App Store 同維基數據。",
+    "澳門冇 Google；港澳冇維基數據。",
+    "維基榜今日多新聞明星，已略過。"
+  ]
+}
