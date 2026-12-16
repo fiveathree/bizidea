@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:08:25.913Z",
+  "headline": "Muse 再度霸榜多國，AI 學習、短劇同聖誕禮品需求續熱",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "教小店用 Muse、Gemini、Claude 寫文案、做客服，開實體或網上班。",
+      "evidence": "App Store：Muse 喺 HK、TW、JP、GB、NL 排第 1；Claude、Gemini 多地入榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "幫短劇平台或創作者翻譯字幕、配粵語／台灣國語配音，按集收費。",
+      "evidence": "App Store：紅果短劇 TW 第 2、MO 第 3、HK 第 5；TH、US 有短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "聖誕交換禮物套裝",
+      "idea": "預備 $100–200 價位禮物包，加抽籤小卡，主打公司同朋友聚會。",
+      "evidence": "App：NL Lootjestrekken 第 7；Google：NL witte kerst 10000。",
+      "regions": [
+        "NL",
+        "GB",
+        "GB-SCT"
+      ],
+      "score": 4
+    },
+    {
+      "title": "旅遊 eSIM 代售",
+      "idea": "代售日韓東南亞 eSIM，附設定教學同年尾旅行套餐，網上即時發貨。",
+      "evidence": "App Store：GigSky eSIM TW 第 5、HK 第 11；KR Trip.com 第 11。",
+      "regions": [
+        "HK",
+        "TW",
+        "KR",
+        "SG"
+      ],
+      "score": 3
+    },
+    {
+      "title": "冬季保暖用品專題",
+      "idea": "打包羽絨、暖貼同電暖用品，做首波寒流預購同限時優惠。",
+      "evidence": "Google：KR 패딩 2000；TW 入冬首波大陸冷氣團週末來襲相關搜尋 2000。",
+      "regions": [
+        "KR",
+        "TW"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "Muse 霸榜",
+      "detail": "Muse 喺 HK、TW、JP、KR、GB、NL 排第 1，AI 助手成日常工具。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL"
+      ]
+    },
+    {
+      "title": "短劇持續爆紅",
+      "detail": "紅果、PineDrama、BlinkDrama、Melolo 喺亞洲同歐美榜都有位。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "聖誕年尾消費",
+      "detail": "荷蘭抽籤送禮 App 入榜，英國同荷蘭聖誕搜尋上升。",
+      "regions": [
+        "NL",
+        "GB",
+        "GB-SCT"
+      ]
+    }
+  ],
+  "watch": [
+    "Muse 同短劇 App 連續多日霸榜，AI 課程同短劇本地化可繼續跟。",
+    "聖誕送禮由 12.12 購物延續，今日荷蘭抽籤 App 新入榜。",
+    "eSIM 同冬季保暖用品係今日新出現嘅需求。"
+  ],
+  "regions": {
+    "HK": "Muse 第 1；紅果短劇、GigSky eSIM 入榜。",
+    "TW": "Muse 第 1、紅果第 2；消費券搜尋 2000。",
+    "MO": "冇 Google 數據；Gemini、紅果短劇入榜。",
+    "JP": "Muse 第 1；ホットペッパー等餐飲 App 入榜。",
+    "KR": "天氣搜尋極高；패딩 2000，Trip.com 入榜。",
+    "SG": "CapCut 第 1、Muse 第 2；維基數據少。",
+    "TH": "短劇 App 同 Shopee 入榜。",
+    "IN": "Blinkit、Meesho 等購物 App 入榜。",
+    "GB": "Muse 第 1；聖誕搜尋 2000。",
+    "GB-SCT": "冇 App Store 同維基。",
+    "NL": "Muse 第 1；witte kerst 10000。",
+    "US": "frenzy 第 1；Vinted、短劇 App 入榜。"
+  },
+  "hot": {
+    "HK": [
+      "KODAK Memory Link",
+      "GigSky: eSIM + Global Coverage",
+      "紅果短劇 - 好內容多品類隨心看",
+      "大家樂",
+      "長者 生活 津貼"
+    ],
+    "TW": [
+      "消費券",
+      "悠遊 卡",
+      "GigSky: eSIM + Global Coverage",
+      "紅果短劇 - 好內容多品類隨心看",
+      "威秀影城訂票App",
+      "嗒奇：機械鍵盤"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "澳門智慧教學"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "すかいらーくアプリ",
+      "霜降り和牛丼すき家",
+      "マクドナルド メニュー",
+      "宝くじ"
+    ],
+    "KR": [
+      "패딩",
+      "네이버페이",
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "ICN SMARTPASS (인천공항 스마트패스)",
+      "롯데월드 어드벤처",
+      "캐치테이블"
+    ],
+    "SG": [
+      "BTS Official Light Stick Ver.4",
+      "My SIMBA",
+      "CapCut: Video & Photo Editor"
+    ],
+    "TH": [
+      "Thaimart - Marketplace",
+      "TikTok Shop",
+      "Shopee TH: ซื้อของออนไลน์ส่งไว"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping",
+      "Nykaa Fashion - Shopping App",
+      "Zomato: Food Delivery & Dining"
+    ],
+    "GB": [
+      "christmas",
+      "M&S - Fashion, Food & Homeware",
+      "Tesco Grocery & Clubcard",
+      "CrownCards - Trading Cards"
+    ],
+    "GB-SCT": [
+      "christmas",
+      "december 25 snow forecast uk"
+    ],
+    "NL": [
+      "witte kerst",
+      "Lootjestrekken.nl | Drawnames",
+      "HEMA",
+      "Snackspert",
+      "Lidl Plus"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace"
+    ]
+  },
+  "caveats": [
+    "MO 冇 Google 數據。",
+    "MO、SG、TH、GB-SCT 維基數據缺或少。",
+    "GB-SCT 冇 App Store。"
+  ]
+}
