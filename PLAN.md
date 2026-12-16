@@ -51,6 +51,7 @@
 |---|---|---|---|
 | App Store 熱門 App | 11 個（**澳門都有**；蘇格蘭冇獨立商店，跳過） | Apple 官方 RSS：`https://rss.marketingtools.apple.com/api/v2/{國家碼細楷}/apps/top-free/20/apps.json`，每日 1 次。喺 Cloudflare 上面實測（2026-11-04）：呢個網址大多 200、間中 504（每小時會再試）；舊 `itunes.apple.com/.../rss/topfreeapplications` 次次 403，**唔好用**。注意本機 `wrangler dev` 結果相反，要用 `wrangler dev --remote` 先測得準 | `source = app_store`；`keyword` 放 App 名，`traffic` 放 NULL（只有排名），`news_url` 放 App 連結。只睇免費榜。補返澳門冇 Google Trends 嘅缺口 |
 | 維基百科熱門頁面 | 9 個：台、日、韓、新、泰、印、英、荷、美（**港、澳冇**：Wikimedia 唔公開；**蘇格蘭冇**：只有國家級，跳過） | Wikimedia 官方 API：`https://wikimedia.org/api/rest_v1/metrics/pageviews/top-per-country/{GEO}/all-access/{YYYY/MM/DD}`，每日 1 次讀前一日 | `source = wikipedia`；`traffic` 放 `views_ceil`。要剔走首頁（Main_Page、メインページ、Hoofdpagina…）同所有標題有 `:` 嘅頁（Special:Search、Wikipedia:首页…）。Wikimedia 規定要帶有聯絡方式嘅 User-Agent（例如 repo 網址），咁樣係正常表明身份，唔係偽裝 |
+| Cloudflare Radar 急升網域 | 11 個（蘇格蘭冇：Radar 只有國家級，跳過） | Cloudflare Radar 官方 API：`https://api.cloudflare.com/client/v4/radar/ranking/top?rankingType=TRENDING_RISE&location={GEO}&limit=20`，每日 1 次（讀到 Radar 前一日資料就唔再讀）。要 Cloudflare API Token（Account > Radar > Read），放喺 Secret `RADAR_TOKEN`；冇設定就自動跳過 | `source = cloudflare_radar`；`keyword` 放網域，`traffic` 放 `pctRankChange`（排名升幅 %，四捨五入），`news_url` 放 `https://網域`。2026-12-16 用戶要求加，代替收費嘅 Similarweb（自助方案唔包 API） |
 | X 熱話 | 全部，日本最有用 | Grok API `x_search`，每地區每日 1–2 次 | 每 1,000 次大約 US$5；一次大約 45 秒，要放後台 |
 | Reddit | 英、蘇格蘭、荷、美、印、新、日、港、台 | 各版公開 RSS，例如 `/r/unitedkingdom/top/.rss?t=day` | 先測 Worker 會唔會俾 Reddit 擋 |
 | PTT | 台灣 | 網頁版公開板（例如 Lifeismoney、e-shopping） | 先測；八卦版要 18 歲確認 cookie，唔做 |
@@ -130,6 +131,7 @@ CREATE INDEX idx_trends_seen ON trends(seen_at);  -- 頁面只讀最近幾日，
 ### 階段 3：加來源
 - [x] App Store 免費榜（6 地區，每日 1 次）
 - [x] 維基百科按國家熱門頁面（台、日、英、荷，每日 1 次，剔走首頁同 `:` 頁）
+- [x] Cloudflare Radar 急升網域（11 地區，每日 1 次，頁面「上升網站」分頁）— 2026-12-16
 - [ ] Grok `x_search`（每地區每日 1–2 次）
 - [ ] Reddit RSS（先測試能否讀取）
 - [ ] PTT 指定板（先測試）
@@ -210,8 +212,9 @@ CREATE INDEX idx_trends_seen ON trends(seen_at);  -- 頁面只讀最近幾日，
 
 1. Cloudflare 帳戶（用 fiveathree@gmail.com）建立 Worker 同 D1 database
 2. ~~喺 Worker 加 Secret：`ANTHROPIC_API_KEY`~~：唔再需要，AI 分析由 claude.ai 雲端排程做
-3. 階段 3 先加：`XAI_API_KEY`（Grok）
-4. 設定 Cron Trigger
+3. Secret `RADAR_TOKEN`：Cloudflare API Token，權限 Account > Radar > Read（2026-12-16 加，Radar 來源用）
+4. 階段 3 先加：`XAI_API_KEY`（Grok）
+5. 設定 Cron Trigger
 
 ## 9. 預計成本（每月）
 

@@ -1,7 +1,7 @@
 // 頁面次序：第一行亞洲東部，第二行其餘；GB-SCT = 蘇格蘭（Google Trends 子地區）
 const GEOS = ["HK", "TW", "MO", "JP", "KR", "SG", "TH", "IN", "GB", "GB-SCT", "NL", "US"];
-// 結構上冇數據，唔使每個鐘去試：Apple 冇蘇格蘭商店；Wikimedia 唔公開港澳，亦冇蘇格蘭
-const SKIP = { app_store: ["GB-SCT"], wikipedia: ["HK", "MO", "GB-SCT"] };
+// 結構上冇數據，唔使每個鐘去試：Apple 冇蘇格蘭商店；Wikimedia 唔公開港澳，亦冇蘇格蘭；Radar 只有國家級
+const SKIP = { app_store: ["GB-SCT"], wikipedia: ["HK", "MO", "GB-SCT"], cloudflare_radar: ["GB-SCT"] };
 const UA = "BizIdea/1.0 (https://github.com/fiveathree/bizidea)"; // Wikimedia 規定要表明身份
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" };
@@ -85,13 +85,32 @@ async function wikipedia(geo, d) {
     }));
 }
 
+// 每日一次：Cloudflare Radar 急升網域（TRENDING_RISE），traffic = 排名升幅 %
+// 要 Cloudflare API Token（Account > Radar > Read），放喺 secret RADAR_TOKEN
+async function radar(geo, token) {
+  const { result } = await getJSON(
+    `https://api.cloudflare.com/client/v4/radar/ranking/top?rankingType=TRENDING_RISE&location=${geo}&limit=20&format=json`,
+    { authorization: `Bearer ${token}` }
+  );
+  const d = result.meta?.top_0?.date ?? day(1);
+  return result.top_0
+    .filter((t) => t.domain)
+    .sort((a, b) => a.rank - b.rank)
+    .map((t) => ({
+      keyword: t.domain,
+      traffic: Number.isFinite(t.pctRankChange) ? Math.round(t.pctRankChange) : null,
+      news_url: `https://${t.domain}`,
+      seen_at: stamp(d),
+    }));
+}
+
 async function collect(env) {
   const appDay = day(0);
   const wikiDay = day(1);
   // 每日來源：今日已經攞到嘅地區就唔再讀
   const { results: done } = await env.DB.prepare(
     `SELECT DISTINCT source || geo k FROM trends
-     WHERE (source = 'app_store' AND seen_at = ?) OR (source = 'wikipedia' AND seen_at = ?)`
+     WHERE (source = 'app_store' AND seen_at = ?) OR (source IN ('wikipedia', 'cloudflare_radar') AND seen_at >= ?)`
   )
     .bind(stamp(appDay), stamp(wikiDay))
     .all();
@@ -104,6 +123,8 @@ async function collect(env) {
       jobs.push(["app_store", g, () => appStore(g, appDay)]);
     if (!have.has(`wikipedia${g}`) && !SKIP.wikipedia.includes(g))
       jobs.push(["wikipedia", g, () => wikipedia(g, wikiDay)]);
+    if (env.RADAR_TOKEN && !have.has(`cloudflare_radar${g}`) && !SKIP.cloudflare_radar.includes(g))
+      jobs.push(["cloudflare_radar", g, () => radar(g, env.RADAR_TOKEN)]);
   }
   const results = await Promise.allSettled(jobs.map(([, , run]) => run()));
 
@@ -137,8 +158,9 @@ const NAMES = {
 };
 const SOURCES = [
   ["google_trends", "Google 熱搜"],
-  ["app_store", "App Store 熱門"],
+  ["app_store", "App Store<em> 熱門</em>"],
   ["wikipedia", "維基熱門"],
+  ["cloudflare_radar", "上升網站"],
 ];
 // 外來連結只准 http(s)，其他（javascript: 之類）一律改做 Google 搜尋
 const link = (url, keyword) =>
@@ -154,7 +176,7 @@ const FAVICON =
 
 // 分享預覽（FB／LINE／WhatsApp／X）：圖喺 public/og.png
 const SITE = "https://bizidea.fiveathree.workers.dev";
-const DESC = "港、台、澳、日、韓、新、泰、印、英、蘇格蘭、荷、美 12 個地區每日網上熱搜、熱門 App 同熱門話題，一版睇晒。";
+const DESC = "港、台、澳、日、韓、新、泰、印、英、蘇格蘭、荷、美 12 個地區每日網上熱搜、熱門 App、熱門話題同急升網站，一版睇晒。";
 const og = (title, desc, path) =>
   `<meta property="og:type" content="website"><meta property="og:site_name" content="BizIdea 商機雷達">` +
   `<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">` +
@@ -163,7 +185,7 @@ const og = (title, desc, path) =>
   `<meta name="twitter:card" content="summary_large_image">`;
 
 // 每個地區 + 來源揀最多 SHOW 條：
-// Google 熱搜 = 過去 24 小時、按流量；App Store = 最新一日、按排名；維基 = 最新一日、按瀏覽量
+// Google 熱搜 = 過去 24 小時、按流量；App Store／上升網站 = 最新一日、按排名；維基 = 最新一日、按瀏覽量
 function pick(rows, geo, source, n = SHOW) {
   const mine = rows.filter((r) => r.geo === geo && r.source === source);
   if (source === "google_trends") {
@@ -215,6 +237,7 @@ async function apiData(env) {
       google_trends: "過去 24 小時，traffic = 大約搜尋量",
       app_store: "今日免費榜，按排名次序，冇 traffic",
       wikipedia: "前一日（UTC）按國家瀏覽量，traffic = 瀏覽量",
+      cloudflare_radar: "Cloudflare Radar 前一日急升網域，按排名次序，traffic = 排名升幅 %",
     },
     regions: GEOS.map((geo) => ({
       geo,
@@ -255,7 +278,7 @@ async function page(env) {
         ? items
             .map((r) => {
               const h = hot?.[g].has(r.keyword);
-              return `<li${h ? ' class="hot"' : ""}><a href="${esc(link(r.news_url, r.keyword))}" target="_blank" rel="noopener" title="${esc(r.keyword)}">${h ? "🔥 " : ""}${esc(r.keyword)}</a><small>${fmt(r.traffic)}</small></li>`;
+              return `<li${h ? ' class="hot"' : ""}><a href="${esc(link(r.news_url, r.keyword))}" target="_blank" rel="noopener" title="${esc(r.keyword)}">${h ? "🔥 " : ""}${esc(r.keyword)}</a><small>${src === "cloudflare_radar" ? (r.traffic == null ? "" : `↑${r.traffic.toLocaleString("en")}%`) : fmt(r.traffic)}</small></li>`;
             })
             .join("")
         : `<li class="empty">暫無數據</li>`;
@@ -274,7 +297,7 @@ async function page(env) {
   const riseBox = `<input type="radio" name="t" id="trise"><label for="trise">📈 連續上升</label><section class="rise"><h2>📈 連續上升</h2><ol>${riseLi}</ol></section>`;
   const srcTabs = SOURCES.map(
     ([src, name], i) => `<input type="radio" name="s" id="s_${src}"${i ? "" : " checked"}><label for="s_${src}">${name}</label>`
-  ).join("") + (hot ? `<input type="checkbox" id="hot"><label for="hot" title="只睇每日 AI 報告揀出嘅商機關鍵字">🔥 只睇商機</label>` : "");
+  ).join("") + (hot ? `<input type="checkbox" id="hot"><label for="hot" title="只睇每日 AI 報告揀出嘅商機關鍵字">🔥 <em>只睇</em>商機</label>` : "");
   const showSrc = SOURCES.map(([src]) => `body:has(#s_${src}:checked) ol.${src}`).join(",");
   return `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BizIdea 商機雷達</title><meta name="description" content="${DESC}">${og("BizIdea 商機雷達", DESC, "/")}
@@ -284,7 +307,7 @@ async function page(env) {
 *{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--fg);height:100dvh;display:flex;flex-direction:column}
 header{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 16px}h1{font-size:20px;margin:0}header span{color:var(--mute);font-size:13px}
 nav{display:flex;gap:4px;margin-left:auto}nav label{padding:5px 12px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:13px;background:var(--card)}
-nav input:checked+label{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+nav input:checked+label{background:var(--acc);border-color:var(--acc);color:var(--bg)}nav em{font-style:normal}
 input{position:absolute;opacity:0;pointer-events:none}input:focus-visible+label{outline:2px solid var(--acc);outline-offset:2px}
 main{flex:1;min-height:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr)) auto;gap:8px;padding:0 16px 12px}main label{display:none}
 section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;overflow:hidden}
@@ -298,14 +321,14 @@ footer{padding:0 16px 8px;color:var(--mute);font-size:12px}
 .rise ol{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis}.rise li{display:inline;border:0;margin-right:14px}.rise a,.rise small{display:inline}.rise li::before{margin-right:3px}.rise small{margin-left:4px}
 body:has(#hot:checked) section:not(.rise) li:not(.hot){display:none}body:has(#hot:checked) section:not(.rise) ol:not(:has(.hot))::before{content:"今日冇 🔥 商機";color:var(--mute);font-size:13px}
 a.rep{flex:none;padding:4px 10px;border-radius:999px;background:var(--acc);color:var(--bg);font-size:13px}
-@media(max-width:760px){nav{margin-left:0;width:100%}nav label{flex:1;text-align:center;padding:6px 2px;white-space:nowrap;font-size:12px}
+@media(max-width:760px){nav{margin-left:0;width:100%}nav label{flex:1;text-align:center;padding:6px 2px;white-space:nowrap;font-size:12px}nav em{display:none}
 main{grid-template-rows:auto auto auto minmax(0,1fr);align-content:start;gap:6px}
 main label{display:block;text-align:center;padding:7px 0;border-radius:8px;cursor:pointer;font-size:13px;white-space:nowrap}
 main input:checked+label{background:var(--acc);color:var(--bg)}section,section.rise{display:none;grid-row:4;grid-column:1/-1}main input:checked+label+section{display:block}h2{display:none}
 label[for=trise]{grid-column:1/-1}.rise li{display:flex;border-bottom:1px solid var(--line);margin:0}
 li{font-size:15px;padding:6px 0}small{font-size:12px}}
 </style></head><body><header><h1>BizIdea 商機雷達</h1><a class="rep" href="/report">📊 今日報告</a><span>今日 ${today}・每小時整點更新，下次 ${next}（港台時間）</span><nav>${srcTabs}</nav></header><main>${cols}${riseBox}</main>
-<footer>資料來源：Google Trends（過去 24 小時，數字係大約搜尋量）・Apple App Store 免費榜（今日排名）・Wikimedia 維基百科（前一日瀏覽量）。澳門冇 Google 數據；港澳冇維基數據；蘇格蘭只有 Google 數據（App Store 同維基併入英國）。${hot ? "🔥 = 最新每日報告由 AI 揀出嘅商機關鍵字。" : ""}</footer></body></html>`;
+<footer>資料來源：Google Trends（過去 24 小時，數字係大約搜尋量）・Apple App Store 免費榜（今日排名）・Wikimedia 維基百科（前一日瀏覽量）・Cloudflare Radar 上升網站（前一日排名升幅）。澳門冇 Google 數據；港澳冇維基數據；蘇格蘭只有 Google 數據（其他來源併入英國）。${hot ? "🔥 = 最新每日報告由 AI 揀出嘅商機關鍵字。" : ""}</footer></body></html>`;
 }
 
 // 每日報告：雲端排程每朝寫 reports/YYYY-MM-DD.json 同 reports/index.json 入 GitHub，呢度直接讀

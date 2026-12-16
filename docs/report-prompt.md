@@ -16,13 +16,14 @@ curl -sf https://bizidea.fiveathree.workers.dev/api/data -o /tmp/data.json
 
 失敗就等 60 秒再試，最多 3 次；都唔得就停，唔好 commit 任何嘢。
 
-資料有 12 個地區（`HK TW MO JP KR SG TH IN GB GB-SCT NL US`），每個地區 3 個來源：
+資料有 12 個地區（`HK TW MO JP KR SG TH IN GB GB-SCT NL US`），每個地區 4 個來源：
 
 - `google_trends`：過去 24 小時熱搜，`traffic` = 大約搜尋量
 - `app_store`：今日免費榜，按排名次序，冇 `traffic`
 - `wikipedia`：前一日按國家瀏覽量，`traffic` = 瀏覽量
+- `cloudflare_radar`：Cloudflare Radar 前一日急升網域，按排名次序，`traffic` = 排名升幅 %。新電商、新服務網站急升就係商機訊號；CDN、廣告、追蹤、成人同明顯雜訊網域唔理
 
-有啲組合本身冇數據（澳門冇 Google；港澳同蘇格蘭冇維基；蘇格蘭冇 App Store），亦可能有地區嘅 App Store 當日未讀到。空陣列唔係錯誤，喺 `caveats` 講就得。
+有啲組合本身冇數據（澳門冇 Google；港澳同蘇格蘭冇維基；蘇格蘭冇 App Store 同 Radar），亦可能有地區嘅 App Store 當日未讀到。空陣列唔係錯誤，喺 `caveats` 講就得。
 
 ## 第 2 步：睇之前嘅報告
 
@@ -59,7 +60,7 @@ UTF-8、2 格縮排，用繁體中文、香港廣東話口語，風格參考 `do
 
 ## 第 5 步：檢查
 
-用 `node` 檢查：JSON parse 得到、欄位齊、`regions` 同 `hot` 都有齊 12 個 key 而且只用上面嘅代碼、`score` 係 1–5 整數、所有 `regions` 陣列只用上面嘅代碼、`hot` 每個地區最多 10 個，而且每個關鍵字都喺 `/tmp/data.json` 同一地區三個來源嘅 `keyword` 入面搵到（逐個比對，搵唔到就刪走）。唔啱就改到啱。
+用 `node` 檢查：JSON parse 得到、欄位齊、`regions` 同 `hot` 都有齊 12 個 key 而且只用上面嘅代碼、`score` 係 1–5 整數、所有 `regions` 陣列只用上面嘅代碼、`hot` 每個地區最多 10 個，而且每個關鍵字都喺 `/tmp/data.json` 同一地區四個來源嘅 `keyword` 入面搵到（逐個比對，搵唔到就刪走）。唔啱就改到啱。
 
 ## 第 6 步：更新 `reports/index.json`
 

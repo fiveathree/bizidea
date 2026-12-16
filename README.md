@@ -69,8 +69,9 @@
 | **Google Trends「Trending Now」** | 12 個入面 11 個，**蘇格蘭都有**（用子地區 `GB-SCT`，內容同英國唔同）；**澳門冇**（Google 回 HTTP 400） | 每小時 | 每地區大約 10 條 | 大約搜尋量（例如 `500+`、`10K+`） | 公開 RSS `trends.google.com/trending/rss?geo=XX` |
 | **App Store 免費榜** | 11 個（**澳門都有**；蘇格蘭冇獨立商店，併入英國） | 每日 1 次（未攞到就每小時再試；新版網址間中 502/504） | 每地區 20 個 App | 排名（冇下載數字） | Apple 官方 RSS `rss.marketingtools.apple.com` |
 | **維基百科熱門頁面** | 9 個：台、日、韓、新、泰、印、英、荷、美（**港、澳冇**：瀏覽量太少，Wikimedia 唔公開；**蘇格蘭冇**：只有國家級數據） | 每日 1 次，讀前一日 | 每地區 20 頁（已剔走首頁、Special: 頁） | 前一日瀏覽量 | Wikimedia 官方 Pageviews API |
+| **Cloudflare Radar 上升網站** | 11 個（蘇格蘭冇：Radar 只有國家級數據，併入英國） | 每日 1 次（未讀到 Radar 前一日資料就每小時再試） | 每地區 20 個網域，按急升排名 | 排名升幅 %（`pctRankChange`，頁面顯示「↑123%」） | Cloudflare Radar 官方 API（`TRENDING_RISE`），要 Secret `RADAR_TOKEN` |
 
-**全部都係公開、官方、免費、唔使 API key** 嘅途徑；冇偽裝瀏覽器、冇用 proxy。Wikimedia 規定要表明身份，所以請求帶 `BizIdea/1.0 (https://github.com/fiveathree/bizidea)` User-Agent。
+**全部都係公開、官方、免費**嘅途徑（只有 Radar 要一個免費嘅 Cloudflare API Token，放喺 Secret，冇 commit 入 repo）；冇偽裝瀏覽器、冇用 proxy。Wikimedia 規定要表明身份，所以請求帶 `BizIdea/1.0 (https://github.com/fiveathree/bizidea)` User-Agent。
 
 ### 資料表 `trends`
 
@@ -78,8 +79,8 @@
 CREATE TABLE trends (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   geo TEXT NOT NULL,       -- HK TW MO JP KR SG TH IN GB GB-SCT NL US
-  source TEXT NOT NULL,    -- google_trends / app_store / wikipedia
-  keyword TEXT NOT NULL,   -- 熱搜字 / App 名 / 維基頁面標題
+  source TEXT NOT NULL,    -- google_trends / app_store / wikipedia / cloudflare_radar
+  keyword TEXT NOT NULL,   -- 熱搜字 / App 名 / 維基頁面標題 / 網域
   traffic INTEGER,         -- Google：大約搜尋量；維基：瀏覽量；App Store：NULL
   news_url TEXT,           -- Google：相關新聞；App Store：App 頁；維基：維基頁
   seen_at TEXT NOT NULL,   -- Google：RSS pubDate；App Store / 維基：資料日期 T00:00:00Z
