@@ -21,7 +21,7 @@ curl -sf https://bizidea.fiveathree.workers.dev/api/data -o /tmp/data.json
 - `google_trends`：過去 24 小時熱搜，`traffic` = 大約搜尋量
 - `app_store`：今日免費榜，按排名次序，冇 `traffic`
 - `wikipedia`：前一日按國家瀏覽量，`traffic` = 瀏覽量
-- `cloudflare_radar`：Cloudflare Radar 前一日急升網域，按排名次序，`traffic` = 排名升幅 %。新電商、新服務網站急升就係商機訊號；CDN、廣告、追蹤、成人同明顯雜訊網域唔理
+- `cloudflare_radar`：Cloudflare Radar 今日急升網域，按排名次序，`traffic` = 排名升幅 %。新電商、新服務網站急升就係商機訊號；CDN、廣告、追蹤、成人同明顯雜訊網域唔理
 
 有啲組合本身冇數據（澳門冇 Google；港澳同蘇格蘭冇維基；蘇格蘭冇 App Store 同 Radar），亦可能有地區嘅 App Store 當日未讀到。空陣列唔係錯誤，喺 `caveats` 講就得。
 

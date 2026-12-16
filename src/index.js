@@ -85,11 +85,11 @@ async function wikipedia(geo, d) {
     }));
 }
 
-// 每日一次：Cloudflare Radar 急升網域（TRENDING_RISE），traffic = 排名升幅 %
+// 每日一次：Cloudflare Radar 急升網域（TRENDING_RISE，每地區最多 10 個），traffic = 排名升幅 %
 // 要 Cloudflare API Token（Account > Radar > Read），放喺 secret RADAR_TOKEN
 async function radar(geo, token) {
   const { result } = await getJSON(
-    `https://api.cloudflare.com/client/v4/radar/ranking/top?rankingType=TRENDING_RISE&location=${geo}&limit=20&format=json`,
+    `https://api.cloudflare.com/client/v4/radar/ranking/top?rankingType=TRENDING_RISE&location=${geo}&limit=10&format=json`,
     { authorization: `Bearer ${token}` }
   );
   const d = result.meta?.top_0?.date ?? day(1);
@@ -107,10 +107,10 @@ async function radar(geo, token) {
 async function collect(env) {
   const appDay = day(0);
   const wikiDay = day(1);
-  // 每日來源：今日已經攞到嘅地區就唔再讀
+  // 每日來源：今日已經攞到嘅地區就唔再讀（Radar 資料日期 = 今日 UTC，未更新就每個鐘再試）
   const { results: done } = await env.DB.prepare(
     `SELECT DISTINCT source || geo k FROM trends
-     WHERE (source = 'app_store' AND seen_at = ?) OR (source IN ('wikipedia', 'cloudflare_radar') AND seen_at >= ?)`
+     WHERE (source IN ('app_store', 'cloudflare_radar') AND seen_at = ?) OR (source = 'wikipedia' AND seen_at = ?)`
   )
     .bind(stamp(appDay), stamp(wikiDay))
     .all();
@@ -237,7 +237,7 @@ async function apiData(env) {
       google_trends: "過去 24 小時，traffic = 大約搜尋量",
       app_store: "今日免費榜，按排名次序，冇 traffic",
       wikipedia: "前一日（UTC）按國家瀏覽量，traffic = 瀏覽量",
-      cloudflare_radar: "Cloudflare Radar 前一日急升網域，按排名次序，traffic = 排名升幅 %",
+      cloudflare_radar: "Cloudflare Radar 今日急升網域，按排名次序，traffic = 排名升幅 %",
     },
     regions: GEOS.map((geo) => ({
       geo,
@@ -328,7 +328,7 @@ main input:checked+label{background:var(--acc);color:var(--bg)}section,section.r
 label[for=trise]{grid-column:1/-1}.rise li{display:flex;border-bottom:1px solid var(--line);margin:0}
 li{font-size:15px;padding:6px 0}small{font-size:12px}}
 </style></head><body><header><h1>BizIdea 商機雷達</h1><a class="rep" href="/report">📊 今日報告</a><span>今日 ${today}・每小時整點更新，下次 ${next}（港台時間）</span><nav>${srcTabs}</nav></header><main>${cols}${riseBox}</main>
-<footer>資料來源：Google Trends（過去 24 小時，數字係大約搜尋量）・Apple App Store 免費榜（今日排名）・Wikimedia 維基百科（前一日瀏覽量）・Cloudflare Radar 上升網站（前一日排名升幅）。澳門冇 Google 數據；港澳冇維基數據；蘇格蘭只有 Google 數據（其他來源併入英國）。${hot ? "🔥 = 最新每日報告由 AI 揀出嘅商機關鍵字。" : ""}</footer></body></html>`;
+<footer>資料來源：Google Trends（過去 24 小時，數字係大約搜尋量）・Apple App Store 免費榜（今日排名）・Wikimedia 維基百科（前一日瀏覽量）・Cloudflare Radar 上升網站（排名升幅）。澳門冇 Google 數據；港澳冇維基數據；蘇格蘭只有 Google 數據（其他來源併入英國）。${hot ? "🔥 = 最新每日報告由 AI 揀出嘅商機關鍵字。" : ""}</footer></body></html>`;
 }
 
 // 每日報告：雲端排程每朝寫 reports/YYYY-MM-DD.json 同 reports/index.json 入 GitHub，呢度直接讀
