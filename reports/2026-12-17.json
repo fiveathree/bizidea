@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T00:08:26.874Z",
+  "headline": "Muse 同 AI 助手繼續霸榜，短劇、二手同資安需求升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "教小店用 Muse、Gemini、Claude 寫文案、做客服，開實體或網上班。",
+      "evidence": "App Store：Muse 喺 HK、TW、JP、KR、GB、NL 排第 1；Claude TW、KR 第 6。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "幫短劇平台或創作者翻譯字幕、配粵語／台灣國語配音，按集收費。",
+      "evidence": "App Store：紅果 TW 第 2、MO 第 4、HK 第 6；TH Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "零售資安私隱顧問",
+      "idea": "為零售小店做客戶資料保安檢查、洩漏應變清單，按次收費。",
+      "evidence": "Google SG：chan brothers data breach 2000、swee lee 1000。",
+      "regions": [
+        "SG",
+        "HK",
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "二手同收藏卡轉售",
+      "idea": "開網店或社團收售二手服飾同卡牌，附真偽驗證同包裝服務。",
+      "evidence": "App Store：US Vinted 第 7；GB CrownCards 第 6、Whatnot 第 9。",
+      "regions": [
+        "US",
+        "GB"
+      ],
+      "score": 3
+    },
+    {
+      "title": "聖誕交換禮物套裝",
+      "idea": "預備 $100–200 禮物包，加抽籤小卡，主打公司同朋友聚會。",
+      "evidence": "App：NL Lootjestrekken.nl | Drawnames 第 14；GB 聖誕卡搜尋 20000。",
+      "regions": [
+        "NL",
+        "GB"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "Muse 霸榜",
+      "detail": "Muse 喺 HK、TW、JP、KR、GB、NL、IN 排第 1，SG、US 第 2。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "GB",
+        "NL",
+        "IN",
+        "SG",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇持續爆紅",
+      "detail": "紅果、Melolo、BlinkDrama、PineDrama 喺亞洲同英美榜有位。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "二手同直播買賣",
+      "detail": "Vinted、Whatnot、CrownCards 入榜，轉售同收藏卡需求續熱。",
+      "regions": [
+        "US",
+        "GB"
+      ]
+    }
+  ],
+  "watch": [
+    "Muse 同短劇 App 連續多日霸榜，AI 課程同短劇本地化可繼續跟。",
+    "聖誕抽籤送禮連續幾日出現，今日荷蘭抽籤 App 仍入榜。",
+    "eSIM 同冬季保暖今日消失；資安同二手轉售係新出現。"
+  ],
+  "regions": {
+    "HK": "Muse 第 1、紅果第 6；維基冇數據。",
+    "TW": "Muse 第 1、紅果第 2；台股搜尋極高。",
+    "MO": "冇 Google 同維基；澳門天氣第 1。",
+    "JP": "Muse 第 1；餐飲同短劇 App 入榜。",
+    "KR": "Meta Muse 第 1；Trip.com 第 16。",
+    "SG": "CapCut 第 1；有商戶資料洩漏搜尋。",
+    "TH": "短劇 App 佔頭 4 之 3，Shopee 入榜。",
+    "IN": "Muse 第 1；Blinkit、Meesho 入榜。",
+    "GB": "Muse 第 1；CrownCards 入榜。",
+    "GB-SCT": "只有 Google 數據，冇 App 同維基。",
+    "NL": "Muse 第 1；抽籤送禮 App 第 14。",
+    "US": "frenzy 第 1；Vinted 第 7、短劇入榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "KODAK Memory Link",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "積金易 (eMPF)",
+      "大快活"
+    ],
+    "TW": [
+      "威秀影城訂票App",
+      "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
+      "紅果短劇 - 好內容多品類隨心看",
+      "多鄰國 - 極速學外語",
+      "麥當勞APP"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "澳門智慧教學",
+      "KODAK Memory Link"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "すかいらーくアプリ",
+      "マツキヨココカラ公式アプリ",
+      "GoodShort(グッドショート)-ショートドラマいつでも",
+      "不二家 ケーキ"
+    ],
+    "KR": [
+      "Trip.com 트립닷컴 - 여행 할인 예약",
+      "네이버플러스 스토어",
+      "ZARA",
+      "이마트"
+    ],
+    "SG": [
+      "chan brothers data breach",
+      "swee lee data breach",
+      "chan brothers customer data leak",
+      "BTS Official Light Stick Ver.4",
+      "My SIMBA"
+    ],
+    "TH": [
+      "Thaimart - Marketplace",
+      "TikTok Shop",
+      "Shopee TH: ซื้อของออนไลน์ส่งไว",
+      "7-Eleven TH"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "toing - Food Delivery"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "M&S - Fashion, Food & Homeware",
+      "Tesco Grocery & Clubcard",
+      "ofgem rate rise ev drivers"
+    ],
+    "GB-SCT": [
+      "ofgem rate rise ev drivers"
+    ],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Lidl Plus",
+      "Woolsocks: The money app",
+      "salaris 2027"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "BlinkDrama - HD Short Dramas",
+      "PineDrama - Short Dramas",
+      "KICK - Live Streaming"
+    ]
+  },
+  "caveats": [
+    "MO 冇 Google、維基數據。",
+    "HK、MO、GB-SCT 冇維基；GB-SCT 冇 App",
+    "SG 維基只得 7 項。"
+  ]
+}
