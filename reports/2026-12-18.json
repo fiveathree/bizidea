@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:08:22Z",
+  "headline": "Muse、AI 助手霸榜，短劇、旅遊同家用電池需求升溫",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "教小店用 Muse、Claude、Gemini 寫文案同做客服，開實體或網上班。",
+      "evidence": "App Store：Muse 七地第 1；Claude TW、KR 第 5。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "IN",
+        "GB",
+        "NL"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "幫短劇平台或創作者做繁中字幕、粵語配音，按集收費。",
+      "evidence": "App Store：紅果 TW 第 2、HK 第 3；TH Melolo 第 1。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "日本酒店機票代訂",
+      "idea": "整理日本酒店、機票優惠，做行程套餐代訂同比價頁。",
+      "evidence": "Radar：TW ikyu.com 升 49%；TH expediataap.com.hk 升 78%。",
+      "regions": [
+        "TW",
+        "TH",
+        "HK"
+      ],
+      "score": 3
+    },
+    {
+      "title": "餐飲優惠碼整合",
+      "idea": "整理連鎖餐廳買一送一同優惠碼，做社群或會員卡比較頁。",
+      "evidence": "Google TW：肯德基紙包雞 1000、買一送一優惠碼 1000；App：PK雙饗卡第 8。",
+      "regions": [
+        "TW"
+      ],
+      "score": 3
+    },
+    {
+      "title": "家用電池安裝諮詢",
+      "idea": "為荷蘭家庭做家用電池報價比較、安裝配對，收介紹費。",
+      "evidence": "Google NL：thuisbatterij 搜尋量 2000，今日熱搜。",
+      "regions": [
+        "NL"
+      ],
+      "score": 2
+    }
+  ],
+  "trends": [
+    {
+      "title": "Muse 霸榜",
+      "detail": "Muse 喺 HK、TW、JP、KR、IN、GB、NL 排第 1，US 第 2。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇持續爆紅",
+      "detail": "紅果、Melolo、PineDrama、BlinkDrama 喺亞洲同英美榜有位。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "二手同聖誕送禮",
+      "detail": "Vinted、CrownCards、Whatnot 同荷蘭抽籤 App 入榜。",
+      "regions": [
+        "US",
+        "GB",
+        "NL"
+      ]
+    }
+  ],
+  "watch": [
+    "Muse、短劇連續多日霸榜，AI 課程同短劇本地化可繼續跟。",
+    "二手轉售同聖誕抽籤送禮仍然入榜。",
+    "資安洩漏搜尋今日消失；旅遊同家用電池係新出現。"
+  ],
+  "regions": {
+    "HK": "Muse 第 1、紅果第 3；維基冇數據。",
+    "TW": "Muse 第 1、紅果第 2；肯德基優惠搜尋上熱搜。",
+    "MO": "冇 Google 同維基；澳門天氣 App 第 1。",
+    "JP": "Muse 第 1；Claude 第 7，餐飲 App 入榜。",
+    "KR": "Meta Muse 第 1；Claude 第 5。",
+    "SG": "BTS 手燈 App 第 1；youtrip 2000。",
+    "TH": "短劇 App 佔頭 3，Shopee 入榜。",
+    "IN": "Muse 第 1；Blinkit、Meesho 入榜。",
+    "GB": "Muse 第 1；CrownCards 第 5。",
+    "GB-SCT": "只有 Google 數據，冇 App、維基同 Radar。",
+    "NL": "Muse 第 1；抽籤送禮 App 第 14。",
+    "US": "frenzy 第 1；Vinted 第 7、短劇入榜。"
+  },
+  "hot": {
+    "HK": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "KODAK Memory Link",
+      "Omart 倉儲式購物平台｜高性價比日常選品倉庫",
+      "積金易 (eMPF)",
+      "佳宝食品超級市場"
+    ],
+    "TW": [
+      "肯德基紙包雞",
+      "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
+      "紅果短劇 - 好內容多品類隨心看",
+      "多鄰國 - 極速學外語",
+      "威秀影城訂票App",
+      "麥當勞APP"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "澳門智慧教學",
+      "KODAK Memory Link"
+    ],
+    "JP": [
+      "ホットペッパーグルメ",
+      "すかいらーくアプリ",
+      "マツキヨココカラ公式アプリ",
+      "はま楽"
+    ],
+    "KR": [
+      "네이버플러스 스토어",
+      "ZARA",
+      "NetShort - 인기 드라마 및 TV 프로그램"
+    ],
+    "SG": [
+      "youtrip",
+      "BTS Official Light Stick Ver.4",
+      "My SIMBA"
+    ],
+    "TH": [
+      "Thaimart - Marketplace",
+      "TikTok Shop",
+      "Shopee TH: ซื้อของออนไลน์ส่งไว",
+      "Melolo - Short Movie & TV"
+    ],
+    "IN": [
+      "Blinkit: Groceries & more",
+      "Meesho: Online Shopping",
+      "Myntra - Fashion Shopping App",
+      "toing - Food Delivery"
+    ],
+    "GB": [
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "M&S - Fashion, Food & Homeware",
+      "Tesco Grocery & Clubcard"
+    ],
+    "GB-SCT": [],
+    "NL": [
+      "Lootjestrekken.nl | Drawnames",
+      "Lidl Plus",
+      "Woolsocks: The money app",
+      "thuisbatterij"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "BlinkDrama - HD Short Dramas",
+      "PineDrama - Short Dramas"
+    ]
+  },
+  "caveats": [
+    "MO 冇 Google、維基數據。",
+    "HK、MO、蘇格蘭冇維基。",
+    "蘇格蘭冇 App 同 Radar。"
+  ]
+}
