@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:08:19Z",
+  "headline": "Muse、AI 助手霸榜，短劇、普發一萬同冷氣團帶旺消費",
+  "opportunities": [
+    {
+      "title": "中小企 AI 應用課程",
+      "idea": "教小店用 Muse、Claude、Gemini 寫文案、做客服，開實體或網上班。",
+      "evidence": "App Store：Muse 喺 HK、TW、JP、IN、GB 排第 1；Claude 喺 TW、KR、JP 都上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "IN",
+        "GB",
+        "NL"
+      ],
+      "score": 5
+    },
+    {
+      "title": "短劇字幕同配音本地化",
+      "idea": "幫短劇平台或創作者做繁中字幕、粵語配音，按集收費。",
+      "evidence": "App Store：紅果短劇 TW 第 2、HK 第 3；TH 前三名全係短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ],
+      "score": 4
+    },
+    {
+      "title": "普發一萬消費優惠整理",
+      "idea": "整理台灣商戶普發一萬優惠，做優惠地圖、懶人包或限時套餐。",
+      "evidence": "Google TW：「普 發 一 萬 什麼 時候 領」1 萬、「普發一萬」5 千。",
+      "regions": [
+        "TW"
+      ],
+      "score": 4
+    },
+    {
+      "title": "冷氣團保暖用品專題",
+      "idea": "推暖爐、電熱毯、防風外套組合，配合冷鋒預報做限時團購。",
+      "evidence": "Google TW：週末冷氣團南下天氣預報 5 千、「天氣」10 萬；HK「天氣」1 萬。",
+      "regions": [
+        "TW",
+        "HK"
+      ],
+      "score": 3
+    },
+    {
+      "title": "日本禮品網購代購",
+      "idea": "代購日本禮品網站商品，做聖誕、年尾送禮精選頁。",
+      "evidence": "Radar JP：giftmall.co.jp 急升 69%；Google JP：カバヤ食品 5 千。",
+      "regions": [
+        "JP"
+      ],
+      "score": 3
+    }
+  ],
+  "trends": [
+    {
+      "title": "AI 助手普及",
+      "detail": "Muse 喺多國 App 榜第 1，Claude、Gemini、ChatGPT 同上榜。",
+      "regions": [
+        "HK",
+        "TW",
+        "JP",
+        "KR",
+        "IN",
+        "GB",
+        "NL",
+        "US"
+      ]
+    },
+    {
+      "title": "短劇爆紅",
+      "detail": "港台澳紅果短劇上榜，泰國前三名全係短劇，美英亦有短劇 App。",
+      "regions": [
+        "HK",
+        "TW",
+        "MO",
+        "TH",
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "年尾優惠與寒冷天氣",
+      "detail": "台灣普發一萬、冷氣團同天氣搜尋偏高，帶動優惠同保暖需求。",
+      "regions": [
+        "TW",
+        "HK"
+      ]
+    }
+  ],
+  "watch": [
+    "Muse 同 AI 助手連續多日霸榜，需求持續。",
+    "短劇字幕、配音商機連續出現，熱度未退。",
+    "日本酒店機票、家用電池今日未見，暫時消失。"
+  ],
+  "regions": {
+    "HK": "天氣熱搜 1 萬；Muse、Gemini、紅果短劇上榜。",
+    "TW": "普發一萬同冷氣團天氣熱搜；Muse、紅果短劇排頭。",
+    "MO": "冇 Google；App 榜有澳門天氣、Gemini。",
+    "JP": "giftmall.co.jp 急升 69%；Muse 排第 1。",
+    "KR": "AI App 多；分類回收、土地交易許可制熱搜。",
+    "SG": "Temu、拼多多上榜；Instarem 熱搜 1 千。",
+    "TH": "短劇 App 佔前三；PM2.5 空氣指數熱搜。",
+    "IN": "Muse 第 1；Meesho、Flipkart 上榜。",
+    "GB": "InPost、Royal Mail 快遞 App 上榜。",
+    "GB-SCT": "Irn Bru 嘉年華熱搜 5 千；冇 App 數據。",
+    "NL": "Muse、Lidl Plus 上榜；aboutyou.nl 急升。",
+    "US": "熱搜多係美式足球；Vinted 上榜。"
+  },
+  "hot": {
+    "HK": [
+      "天氣",
+      "紅果短劇 - 好內容多品類隨心看",
+      "Muse from Meta",
+      "Google Gemini",
+      "Grok - AI 助理"
+    ],
+    "TW": [
+      "普 發 一 萬 什麼 時候 領",
+      "普發一萬",
+      "週末冷氣團南下台灣最新天氣預報與鄭明典分析",
+      "紅果短劇 - 好內容多品類隨心看",
+      "威秀影城訂票App",
+      "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
+      "麥當勞APP"
+    ],
+    "MO": [
+      "紅果短劇 - 好內容多品類隨心看",
+      "澳門天氣DSMG",
+      "豆包 - 生活工作 AI 助手"
+    ],
+    "JP": [
+      "giftmall.co.jp",
+      "ホットペッパーグルメ",
+      "すかいらーくアプリ",
+      "ローチケ",
+      "カバヤ食品"
+    ],
+    "KR": [
+      "대한항공 My",
+      "ZARA",
+      "네이버플러스 스토어",
+      "분리 수거"
+    ],
+    "SG": [
+      "Temu: Shop Like a Billionaire",
+      "Pinduoduo",
+      "instarem",
+      "instarem amaze"
+    ],
+    "TH": [
+      "Melolo - Short Movie & TV",
+      "PineDrama - Short Dramas",
+      "DramaWave - Dramas & Reels",
+      "Shopee TH: ซื้อของออนไลน์ส่งไว",
+      "Thaimart - Marketplace",
+      "ค่าฝุ่น pm วันนี้"
+    ],
+    "IN": [
+      "Meesho: Online Shopping",
+      "Flipkart - Online Shopping App",
+      "Blinkit: Groceries & more",
+      "toing - Food Delivery"
+    ],
+    "GB": [
+      "InPost UK",
+      "Royal Mail",
+      "CrownCards - Trading Cards",
+      "Whatnot: Shop, Sell, Connect",
+      "M&S - Fashion, Food & Homeware",
+      "FlickReels - AI Story & Drama"
+    ],
+    "GB-SCT": [
+      "irn bru carnival"
+    ],
+    "NL": [
+      "aboutyou.nl",
+      "Lidl Plus",
+      "PostNL"
+    ],
+    "US": [
+      "Vinted: Pre-loved marketplace",
+      "PineDrama - Short Dramas",
+      "Capital One Shopping: Save Now"
+    ]
+  },
+  "caveats": [
+    "蘇格蘭冇 App 同 Radar。",
+    "澳門冇 Google；港澳蘇格蘭冇維基。",
+    "維基雜訊多，已略過。"
+  ]
+}
